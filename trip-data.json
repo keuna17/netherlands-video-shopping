@@ -1,0 +1,2622 @@
+{
+  "days": [
+    {
+      "date": "2026-12-29",
+      "short": "12.29",
+      "dow": "TUE",
+      "ko": "화요일",
+      "title": "암스테르담에 도착하다",
+      "english": "A quiet arrival",
+      "subtitle": "스키폴 공항에서 중앙역으로. 긴 여정의 첫날은 천천히 시작해요.",
+      "city": "암스테르담",
+      "theme": "arrival",
+      "tag": "ARRIVAL",
+      "stay": "DoubleTree by Hilton Amsterdam Centraal Station",
+      "transit": [
+        {
+          "a": "Schiphol Airport",
+          "b": "Amsterdam Centraal",
+          "mode": "NS 직행 열차",
+          "duration": "약 14~17분",
+          "detail": "도착층 아래 기차역에서 Amsterdam Centraal 행을 선택하세요.",
+          "url": "https://www.ns.nl/en/journeyplanner/"
+        },
+        {
+          "a": "Amsterdam Centraal",
+          "b": "DoubleTree by Hilton",
+          "mode": "도보",
+          "duration": "약 5~7분",
+          "detail": "Oosterdoksstraat 4. 호텔 체크인 가능 시간과 짐 보관 확인.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Amsterdam%20Centraal&destination=Oosterdoksstraat%204%2C%20Amsterdam&travelmode=walking"
+        }
+      ],
+      "warning": "항공편 도착시간 미확정. 저녁 산책은 무리하지 않고 선택적으로.",
+      "hotel": "더블트리 · 12/29 체크인",
+      "routeinfo": "스키폴공항 → 중앙역 → 호텔",
+      "mood": "가볍게 걷기 · 휴식",
+      "spots": [
+        {
+          "날짜": "2026-12-29",
+          "순서": "1",
+          "장소명": "Amsterdam Centraal (암스테르담 중앙역)",
+          "Google지도용주소": "Amsterdam Centraal Station, Stationsplein, Amsterdam, Netherlands",
+          "유형": "교통",
+          "추천시간": "도착 이후",
+          "방문팁": "스키폴공항에서 열차 도착; 더블트리 호텔까지 도보 약 5~7분",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Amsterdam%20Centraal%20Station%2C%20Stationsplein%2C%20Amsterdam%2C%20Netherlands",
+          "detail": "스키폴공항에서 열차 도착; 더블트리 호텔까지 도보 약 5~7분",
+          "time": "도착 이후",
+          "status": "일정",
+          "official": "",
+          "kind": "교통",
+          "optional": false,
+          "uid": "2026-12-29-1"
+        },
+        {
+          "날짜": "2026-12-29",
+          "순서": "2",
+          "장소명": "DoubleTree by Hilton Amsterdam Centraal Station",
+          "Google지도용주소": "DoubleTree by Hilton Amsterdam Centraal Station, Oosterdoksstraat 4, Amsterdam, Netherlands",
+          "유형": "숙소",
+          "추천시간": "체크인",
+          "방문팁": "12/29 체크인~1/3 체크아웃; 여행 출발점",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=DoubleTree%20by%20Hilton%20Amsterdam%20Centraal%20Station%2C%20Oosterdoksstraat%204%2C%20Amsterdam%2C%20Netherlands",
+          "detail": "12/29 체크인~1/3 체크아웃; 여행 출발점",
+          "time": "체크인",
+          "status": "일정",
+          "official": "",
+          "kind": "숙소",
+          "optional": false,
+          "uid": "2026-12-29-2"
+        },
+        {
+          "날짜": "2026-12-29",
+          "순서": "3",
+          "장소명": "Oosterdok (오스터도크 수변)",
+          "Google지도용주소": "Oosterdok, Amsterdam, Netherlands",
+          "유형": "관광",
+          "추천시간": "여유 있을 때",
+          "방문팁": "입국일 가볍게 산책; 시간·컨디션에 따라 생략 가능",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Oosterdok%2C%20Amsterdam%2C%20Netherlands",
+          "detail": "입국 당일 컨디션이 괜찮으면 호텔 주변의 물가를 가볍게 산책해요.",
+          "time": "체크인 후",
+          "status": "선택",
+          "official": "",
+          "kind": "산책",
+          "optional": true,
+          "uid": "2026-12-29-3"
+        }
+      ],
+      "illustratedMap": {
+        "img": "assets/day-01-arrival.svg",
+        "summary": "스키폴공항 → 암스테르담 중앙역 → 더블트리 호텔 → 오스터도크(선택)",
+        "link": "https://www.google.com/maps/dir/?api=1&origin=Schiphol+Airport&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station&travelmode=transit",
+        "pins": [
+          [
+            "스키폴공항",
+            "Schiphol Airport Amsterdam Netherlands",
+            175,
+            465
+          ],
+          [
+            "암스테르담 중앙역",
+            "Amsterdam Centraal Netherlands",
+            617,
+            370
+          ],
+          [
+            "더블트리 호텔",
+            "Oosterdoksstraat 4 Amsterdam Netherlands",
+            865,
+            339
+          ],
+          [
+            "오스터도크",
+            "Oosterdok Amsterdam Netherlands",
+            990,
+            512
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "short": "12.30",
+      "dow": "WED",
+      "ko": "수요일",
+      "title": "렘브란트에서 마티스까지",
+      "english": "Masters & Matisse",
+      "subtitle": "오전에는 빛을, 오후에는 색을 보고 암스텔강을 따라 걸어요.",
+      "city": "암스테르담",
+      "theme": "art",
+      "tag": "ART DAY",
+      "stay": "DoubleTree by Hilton Amsterdam Centraal Station",
+      "transit": [
+        {
+          "a": "DoubleTree by Hilton Amsterdam Centraal Station, Oosterdoksstraat 4",
+          "b": "더블트리에서 중앙역으로",
+          "mode": "walking",
+          "duration": "호텔 출발 · 도보 약 500m",
+          "detail": "호텔에서 나와 중앙역 앞 광장 방면으로 걸어요. 철도 NS 대신 파란 M 표시를 따라 지하철 입구로 내려가세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Amsterdam+Centraal+Station&travelmode=walking"
+        },
+        {
+          "a": "Amsterdam Centraal Station",
+          "b": "비젤흐라흐트역 → 뮤지엄브뤼흐",
+          "mode": "transit",
+          "duration": "M52 Zuid 방향 2정거장 · 하차 후 도보 약 700m",
+          "detail": "Vijzelgracht에서 내려 Weteringschans를 따라 서쪽으로 걸어요. 다리 위에서 국립미술관 정면이 보여요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Amsterdam+Centraal+Station&destination=Museumbrug%2C+Amsterdam&travelmode=transit"
+        },
+        {
+          "a": "Museumbrug, Amsterdam",
+          "b": "암스테르담 국립미술관",
+          "mode": "walking",
+          "duration": "Museumstraat 1 · 다리에서 약 200m",
+          "detail": "09:45 입구 도착. 2층 명예의 전당에서 베르메르의 〈우유 따르는 여인〉을 찾고, 끝쪽 렘브란트의 〈야경〉으로 이어가요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Museumbrug%2C+Amsterdam&destination=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam&travelmode=walking"
+        },
+        {
+          "a": "Rijksmuseum, Museumstraat 1, Amsterdam",
+          "b": "프린센흐라흐트와 마헤러 다리",
+          "mode": "walking",
+          "duration": "국립미술관에서 도보 약 1.8~2.1km",
+          "detail": "뮤지엄브뤼흐를 다시 건너 Spiegelgracht를 따라 걸은 뒤 Prinsengracht에서 오른쪽으로 꺾어요. 운하를 따라 동쪽으로 가서 암스텔강의 하얀 도개교를 건너세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam&destination=Magere+Brug%2C+Amsterdam&travelmode=walking&waypoints=Museumbrug%2C+Amsterdam%7CSpiegelgracht+%26+Prinsengracht+Amsterdam%7CPrinsengracht+%26+Utrechtsestraat+Amsterdam"
+        },
+        {
+          "a": "Magere Brug, Amsterdam",
+          "b": "H’ART · 셰 마티스",
+          "mode": "walking",
+          "duration": "Amstel 51 · 다리에서 도보 약 450m",
+          "detail": "14시 입장을 목표로 해요. 1900년 자화상에서 출발해 색이 형태를 대신하는 장면을 찾아보고, 마지막에는 컷아웃을 옮긴 인쇄 작품을 비교해 보세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Magere+Brug%2C+Amsterdam&destination=H%E2%80%99ART+Museum%2C+Amstel+51%2C+Amsterdam&travelmode=walking"
+        },
+        {
+          "a": "H’ART Museum, Amstel 51, Amsterdam",
+          "b": "암스테르담 빛 축제",
+          "mode": "walking",
+          "duration": "H’ART에서 도보 약 600m · Amstel 1 안내소",
+          "detail": "강을 따라 북쪽으로 걸어 Waterlooplein 6 건물의 Zwanenburgwal 쪽 안내소로 가세요. 공식 앱에서 가장 가까운 작품 1~2개만 골라요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=H%E2%80%99ART+Museum%2C+Amstel+51%2C+Amsterdam&destination=Waterlooplein+6%2C+Amsterdam&travelmode=walking"
+        },
+        {
+          "a": "Waterlooplein 6, Amsterdam",
+          "b": "그룬뷔르흐발 → 니우마르크트",
+          "mode": "walking",
+          "duration": "도보 약 900m · 사진 포함 30분",
+          "detail": "Staalmeestersbrug 위에서 운하 끝 남교회 첨탑을 바라보세요. Raamgracht와 Sint Antoniesbreestraat를 지나 광장의 성문 건물 De Waag까지 걸어요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Waterlooplein+6%2C+Amsterdam&destination=Nieuwmarkt%2C+Amsterdam&travelmode=walking&waypoints=Staalmeestersbrug+Amsterdam%7CRaamgracht+Amsterdam"
+        },
+        {
+          "a": "Nieuwmarkt, Amsterdam",
+          "b": "제이데이크 · 스투시",
+          "mode": "walking",
+          "duration": "광장에서 도보 약 500m · Zeedijk 22",
+          "detail": "중앙역 방향으로 걸으며 매장이 열려 있으면 암스테르담 후디와 집업 사이즈를 확인해요. 입장 줄이 길면 바로 호텔로 가세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Nieuwmarkt%2C+Amsterdam&destination=Stussy+Amsterdam+Zeedijk+22%2C+Amsterdam&travelmode=walking"
+        },
+        {
+          "a": "Stussy Amsterdam Zeedijk 22, Amsterdam",
+          "b": "더블트리 복귀 · 저녁",
+          "mode": "walking",
+          "duration": "제이데이크에서 도보 약 800m",
+          "detail": "Prins Hendrikkade 쪽 큰길로 나와 역 동쪽 호텔로 돌아오세요. 짐을 두고 호텔 안 WE ARE EDN에서 식사하면 오늘 동선이 끝나요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Stussy+Amsterdam+Zeedijk+22%2C+Amsterdam&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&travelmode=walking"
+        }
+      ],
+      "warning": "10시 국립미술관과 14시 H’ART는 희망 입장 시각이에요. 예매한 시간이 다르면 입장 시각에 맞춰 조정하세요.",
+      "hotel": "더블트리 · 2박째",
+      "routeinfo": "더블트리 → 국립미술관 → 마헤러 다리 → H’ART → 빛 축제 → 니우마르크트 → 더블트리",
+      "mood": "미술관 2곳 · 운하 야경",
+      "spots": [
+        {
+          "날짜": "2026-12-30",
+          "순서": "1",
+          "장소명": "더블트리에서 중앙역으로",
+          "Google지도용주소": "Amsterdam Centraal Station",
+          "유형": "오전",
+          "추천시간": "09:05 – 09:20",
+          "방문팁": "호텔에서 나와 중앙역 앞 광장 방면으로 걸어요. 철도 NS 대신 파란 M 표시를 따라 지하철 입구로 내려가세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Amsterdam+Centraal+Station",
+          "detail": "호텔에서 나와 중앙역 앞 광장 방면으로 걸어요. 철도 NS 대신 파란 M 표시를 따라 지하철 입구로 내려가세요.",
+          "time": "09:05 – 09:20",
+          "status": "",
+          "official": "",
+          "kind": "오전",
+          "optional": false,
+          "uid": "2026-12-30-4",
+          "group": 0,
+          "move": "호텔 출발 · 도보 약 500m",
+          "more": "학생증과 신분증, 두 미술관 예매 화면을 준비해요. 09:20까지 플랫폼에 도착하면 환승 없이 갈 수 있어요.",
+          "links": [
+            [
+              "GVB 경로",
+              "https://www.gvb.nl/en/travel-information/journey-planner"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Amsterdam+Centraal+Station&travelmode=walking",
+          "goods": "",
+          "short": "중앙역"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "2",
+          "장소명": "비젤흐라흐트역 → 뮤지엄브뤼흐",
+          "Google지도용주소": "Museumbrug, Amsterdam",
+          "유형": "오전",
+          "추천시간": "09:20 – 09:45",
+          "방문팁": "Vijzelgracht에서 내려 Weteringschans를 따라 서쪽으로 걸어요. 다리 위에서 국립미술관 정면이 보여요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Museumbrug%2C+Amsterdam",
+          "detail": "Vijzelgracht에서 내려 Weteringschans를 따라 서쪽으로 걸어요. 다리 위에서 국립미술관 정면이 보여요.",
+          "time": "09:20 – 09:45",
+          "status": "",
+          "official": "",
+          "kind": "오전",
+          "optional": false,
+          "uid": "2026-12-30-5",
+          "group": 0,
+          "move": "M52 Zuid 방향 2정거장 · 하차 후 도보 약 700m",
+          "more": "다리 중앙의 자전거 길을 피해 인도 쪽에서 사진을 찍고, 미술관 건물 아래 통로로 들어가세요.",
+          "links": [
+            [
+              "공식 교통 안내",
+              "https://www.rijksmuseum.nl/en/visit/practical-info/address-and-directions"
+            ],
+            [
+              "산책 영상 1:15:30",
+              "https://www.youtube.com/watch?v=Ss7CuJy9x-U&t=4530s"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Amsterdam+Centraal+Station&destination=Museumbrug%2C+Amsterdam&travelmode=transit",
+          "goods": "",
+          "short": "뮤지엄브뤼흐"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "3",
+          "장소명": "암스테르담 국립미술관",
+          "Google지도용주소": "Rijksmuseum, Museumstraat 1, Amsterdam",
+          "유형": "오전",
+          "추천시간": "10:00 – 12:15",
+          "방문팁": "09:45 입구 도착. 2층 명예의 전당에서 베르메르의 〈우유 따르는 여인〉을 찾고, 끝쪽 렘브란트의 〈야경〉으로 이어가요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam",
+          "detail": "09:45 입구 도착. 2층 명예의 전당에서 베르메르의 〈우유 따르는 여인〉을 찾고, 끝쪽 렘브란트의 〈야경〉으로 이어가요.",
+          "time": "10:00 – 12:15",
+          "status": "예약 필요",
+          "official": "",
+          "kind": "오전",
+          "optional": false,
+          "uid": "2026-12-30-1",
+          "group": 0,
+          "move": "Museumstraat 1 · 다리에서 약 200m",
+          "more": "10:00~10:25 대강당과 스테인드글라스 → 10:25~11:20 명예의 전당과 야경 → 11:20~11:55 17세기 회화 또는 도서관 전망대 → 11:55~12:15 뮤지엄숍. 매일 09~17시, 성인 €25. 시간 지정권이 필요하며 작품과 공간은 보존 작업에 따라 달라질 수 있어요.",
+          "links": [
+            [
+              "입장권·운영시간",
+              "https://www.rijksmuseum.nl/en/visit/practical-info/opening-hours-and-prices"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Museumbrug%2C+Amsterdam&destination=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam&travelmode=walking",
+          "goods": "렘브란트",
+          "short": "국립미술관"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "4",
+          "장소명": "점심 · The Café",
+          "Google지도용주소": "Rijksmuseum, Museumstraat 1, Amsterdam",
+          "유형": "오전",
+          "추천시간": "12:15 – 12:55",
+          "방문팁": "수프나 샌드위치로 가볍게 먹어요. 줄이 15분 이상이면 에스프레소 바에서 간단히 해결하고 13시 전에 출발하세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam",
+          "detail": "수프나 샌드위치로 가볍게 먹어요. 줄이 15분 이상이면 에스프레소 바에서 간단히 해결하고 13시 전에 출발하세요.",
+          "time": "12:15 – 12:55",
+          "status": "",
+          "official": "",
+          "kind": "오전",
+          "optional": false,
+          "uid": "2026-12-30-6",
+          "group": 0,
+          "move": "국립미술관 아트리움 · 40분",
+          "more": "점심은 €15~25 정도로 잡은 개인 예산이에요. 17시 전에는 관람권이 필요해 출구를 지나기 전에 들르세요.",
+          "links": [
+            [
+              "카페 안내",
+              "https://www.rijksmuseum.nl/en/visit/practical-info/the-cafe"
+            ]
+          ],
+          "dir": "",
+          "goods": "",
+          "short": "점심"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "5",
+          "장소명": "프린센흐라흐트와 마헤러 다리",
+          "Google지도용주소": "Magere Brug, Amsterdam",
+          "유형": "오후",
+          "추천시간": "12:55 – 13:35",
+          "방문팁": "뮤지엄브뤼흐를 다시 건너 Spiegelgracht를 따라 걸은 뒤 Prinsengracht에서 오른쪽으로 꺾어요. 운하를 따라 동쪽으로 가서 암스텔강의 하얀 도개교를 건너세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Magere+Brug%2C+Amsterdam",
+          "detail": "뮤지엄브뤼흐를 다시 건너 Spiegelgracht를 따라 걸은 뒤 Prinsengracht에서 오른쪽으로 꺾어요. 운하를 따라 동쪽으로 가서 암스텔강의 하얀 도개교를 건너세요.",
+          "time": "12:55 – 13:35",
+          "status": "",
+          "official": "",
+          "kind": "오후",
+          "optional": false,
+          "uid": "2026-12-30-7",
+          "group": 1,
+          "move": "국립미술관에서 도보 약 1.8~2.1km",
+          "more": "영상에 나오는 Prinsengracht 구간을 반대 방향으로 걸어 H’ART까지 연결해요. 점심이 늦어졌다면 운하 사진은 한 곳에서만 찍고 바로 이동하세요.",
+          "links": [
+            [
+              "운하 영상 59:50",
+              "https://www.youtube.com/watch?v=Ss7CuJy9x-U&t=3590s"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam&destination=Magere+Brug%2C+Amsterdam&travelmode=walking&waypoints=Museumbrug%2C+Amsterdam%7CSpiegelgracht+%26+Prinsengracht+Amsterdam%7CPrinsengracht+%26+Utrechtsestraat+Amsterdam",
+          "goods": "",
+          "short": "마헤러 다리"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "6",
+          "장소명": "H’ART · 셰 마티스",
+          "Google지도용주소": "H’ART Museum, Amstel 51, Amsterdam",
+          "유형": "오후",
+          "추천시간": "13:45 – 16:30",
+          "방문팁": "14시 입장을 목표로 해요. 1900년 자화상에서 출발해 색이 형태를 대신하는 장면을 찾아보고, 마지막에는 컷아웃을 옮긴 인쇄 작품을 비교해 보세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=H%E2%80%99ART+Museum%2C+Amstel+51%2C+Amsterdam",
+          "detail": "14시 입장을 목표로 해요. 1900년 자화상에서 출발해 색이 형태를 대신하는 장면을 찾아보고, 마지막에는 컷아웃을 옮긴 인쇄 작품을 비교해 보세요.",
+          "time": "13:45 – 16:30",
+          "status": "예약 권장",
+          "official": "",
+          "kind": "오후",
+          "optional": false,
+          "uid": "2026-12-30-2",
+          "group": 1,
+          "move": "Amstel 51 · 다리에서 도보 약 450m",
+          "more": "14:00~15:10 초기 회화와 색채 → 15:10~16:05 후기 작업과 가장 마음에 든 작품 다시 보기 → 16:05~16:30 도록과 엽서. 10~17시 운영, 전시는 2027년 2월 14일까지예요. 특별전 요금은 성인 €29.50, 학생 €18.50로 안내돼요. 한국 대학원생 증빙 인정은 미확인이니 영문 학생증과 재학증명서를 지참하세요.",
+          "links": [
+            [
+              "전시·예매",
+              "https://www.hartmuseum.nl/en/exhibitions/chez-matisse/"
+            ],
+            [
+              "학생 요금",
+              "https://www.hartmuseum.nl/en/plan-your-visit/"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Magere+Brug%2C+Amsterdam&destination=H%E2%80%99ART+Museum%2C+Amstel+51%2C+Amsterdam&travelmode=walking",
+          "goods": "마티스",
+          "short": "마티스"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "7",
+          "장소명": "암스테르담 빛 축제",
+          "Google지도용주소": "Waterlooplein 6, Amsterdam",
+          "유형": "저녁",
+          "추천시간": "16:30 – 17:15",
+          "방문팁": "강을 따라 북쪽으로 걸어 Waterlooplein 6 건물의 Zwanenburgwal 쪽 안내소로 가세요. 공식 앱에서 가장 가까운 작품 1~2개만 골라요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Waterlooplein+6%2C+Amsterdam",
+          "detail": "강을 따라 북쪽으로 걸어 Waterlooplein 6 건물의 Zwanenburgwal 쪽 안내소로 가세요. 공식 앱에서 가장 가까운 작품 1~2개만 골라요.",
+          "time": "16:30 – 17:15",
+          "status": "선택",
+          "official": "",
+          "kind": "저녁",
+          "optional": true,
+          "uid": "2026-12-30-8",
+          "group": 2,
+          "move": "H’ART에서 도보 약 600m · Amstel 1 안내소",
+          "more": "12월 30일 점등은 16:30~23:00예요. 전체 4.5km는 생략하고 17:15에 안내소 쪽으로 돌아오세요. 작품별 위치는 축제 앱에서 확인하고, 추우면 여기서 바로 메트로를 타세요.",
+          "links": [
+            [
+              "점등·안내소",
+              "https://amsterdamlightfestival.com/en/dates-hours"
+            ],
+            [
+              "산책 안내",
+              "https://amsterdamlightfestival.com/en/faq-walk"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=H%E2%80%99ART+Museum%2C+Amstel+51%2C+Amsterdam&destination=Waterlooplein+6%2C+Amsterdam&travelmode=walking",
+          "goods": "",
+          "short": "빛 축제"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "8",
+          "장소명": "그룬뷔르흐발 → 니우마르크트",
+          "Google지도용주소": "Nieuwmarkt, Amsterdam",
+          "유형": "저녁",
+          "추천시간": "17:15 – 17:45",
+          "방문팁": "Staalmeestersbrug 위에서 운하 끝 남교회 첨탑을 바라보세요. Raamgracht와 Sint Antoniesbreestraat를 지나 광장의 성문 건물 De Waag까지 걸어요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Nieuwmarkt%2C+Amsterdam",
+          "detail": "Staalmeestersbrug 위에서 운하 끝 남교회 첨탑을 바라보세요. Raamgracht와 Sint Antoniesbreestraat를 지나 광장의 성문 건물 De Waag까지 걸어요.",
+          "time": "17:15 – 17:45",
+          "status": "",
+          "official": "",
+          "kind": "저녁",
+          "optional": false,
+          "uid": "2026-12-30-9",
+          "group": 2,
+          "move": "도보 약 900m · 사진 포함 30분",
+          "more": "POPtravel 영상에서 Groenburgwal부터 Nieuwmarkt까지 이어지는 구간이에요. 어두운 골목을 피하고 힘들면 Waterlooplein에서 바로 중앙역으로 가세요.",
+          "links": [
+            [
+              "다리에서 시작 2:01:06",
+              "https://www.youtube.com/watch?v=Ss7CuJy9x-U&t=7266s"
+            ],
+            [
+              "광장 2:13:37",
+              "https://www.youtube.com/watch?v=Ss7CuJy9x-U&t=8017s"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Waterlooplein+6%2C+Amsterdam&destination=Nieuwmarkt%2C+Amsterdam&travelmode=walking&waypoints=Staalmeestersbrug+Amsterdam%7CRaamgracht+Amsterdam",
+          "goods": "",
+          "short": "니우마르크트"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "9",
+          "장소명": "제이데이크 · 스투시",
+          "Google지도용주소": "Stussy Amsterdam Zeedijk 22, Amsterdam",
+          "유형": "저녁",
+          "추천시간": "17:45 – 18:10",
+          "방문팁": "중앙역 방향으로 걸으며 매장이 열려 있으면 암스테르담 후디와 집업 사이즈를 확인해요. 입장 줄이 길면 바로 호텔로 가세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Stussy+Amsterdam+Zeedijk+22%2C+Amsterdam",
+          "detail": "중앙역 방향으로 걸으며 매장이 열려 있으면 암스테르담 후디와 집업 사이즈를 확인해요. 입장 줄이 길면 바로 호텔로 가세요.",
+          "time": "17:45 – 18:10",
+          "status": "선택",
+          "official": "",
+          "kind": "저녁",
+          "optional": true,
+          "uid": "2026-12-30-10",
+          "group": 2,
+          "move": "광장에서 도보 약 500m · Zeedijk 22",
+          "more": "영상에서 본 회색 후디와 검정 집업은 재고가 다를 수 있어요. 늦게 출발했을 때 가장 먼저 생략할 구간이에요.",
+          "links": [
+            [
+              "지점 확인",
+              "https://www.stussy.com/blogs/chapters/stussy-amsterdam"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Nieuwmarkt%2C+Amsterdam&destination=Stussy+Amsterdam+Zeedijk+22%2C+Amsterdam&travelmode=walking",
+          "goods": "스투시",
+          "short": "스투시"
+        },
+        {
+          "날짜": "2026-12-30",
+          "순서": "10",
+          "장소명": "더블트리 복귀 · 저녁",
+          "Google지도용주소": "DoubleTree by Hilton Amsterdam Centraal Station, Oosterdoksstraat 4",
+          "유형": "저녁",
+          "추천시간": "18:10 – 19:30",
+          "방문팁": "Prins Hendrikkade 쪽 큰길로 나와 역 동쪽 호텔로 돌아오세요. 짐을 두고 호텔 안 WE ARE EDN에서 식사하면 오늘 동선이 끝나요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4",
+          "detail": "Prins Hendrikkade 쪽 큰길로 나와 역 동쪽 호텔로 돌아오세요. 짐을 두고 호텔 안 WE ARE EDN에서 식사하면 오늘 동선이 끝나요.",
+          "time": "18:10 – 19:30",
+          "status": "",
+          "official": "",
+          "kind": "저녁",
+          "optional": false,
+          "uid": "2026-12-30-11",
+          "group": 2,
+          "move": "제이데이크에서 도보 약 800m",
+          "more": "샐러드나 파스타, 피자 중 한 가지로 €20~35 정도를 잡았어요. 예상 예산이며 호텔 레스토랑 당일 메뉴와 영업은 링크에서 확인하세요.",
+          "links": [
+            [
+              "호텔 식당",
+              "https://www.hilton.com/en/hotels/amscsdi-doubletree-amsterdam-centraal-station/dining/"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Stussy+Amsterdam+Zeedijk+22%2C+Amsterdam&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&travelmode=walking",
+          "goods": "",
+          "short": "호텔"
+        }
+      ],
+      "illustratedMap": {
+        "img": "assets/day-02-art.svg",
+        "summary": "더블트리 → 국립미술관 → 마헤러 다리 → H’ART → 빛 축제 → 니우마르크트 → 더블트리",
+        "link": "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam&travelmode=transit"
+      },
+      "groups": [
+        [
+          "오전",
+          "국립미술관",
+          "09:05 – 12:55",
+          "중앙역에서 M52로 남쪽까지 이동하고 점심은 미술관 안에서 해결해요.",
+          ""
+        ],
+        [
+          "오후",
+          "운하와 마티스",
+          "12:55 – 16:30",
+          "운하를 따라 동쪽으로 걸으면 마티스 전시장에 도착해요.",
+          "bridge"
+        ],
+        [
+          "저녁",
+          "빛 축제와 구시가지",
+          "16:30 – 19:30",
+          "축제 전체를 돌지 않고 호텔 쪽으로 돌아오는 길에 짧게 봐요.",
+          "canal2"
+        ]
+      ],
+      "tools": [
+        [
+          "호텔에서 국립미술관",
+          "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam&travelmode=transit"
+        ],
+        [
+          "미술관 사이 산책",
+          "https://www.google.com/maps/dir/?api=1&origin=Rijksmuseum%2C+Museumstraat+1%2C+Amsterdam&destination=H%E2%80%99ART+Museum%2C+Amstel+51%2C+Amsterdam&travelmode=walking&waypoints=Museumbrug%2C+Amsterdam%7CPrinsengracht+%26+Utrechtsestraat+Amsterdam%7CMagere+Brug%2C+Amsterdam"
+        ],
+        [
+          "저녁 귀가길",
+          "https://www.google.com/maps/dir/?api=1&origin=Waterlooplein+6%2C+Amsterdam&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&travelmode=walking&waypoints=Staalmeestersbrug+Amsterdam%7CNieuwmarkt%2C+Amsterdam%7CStussy+Amsterdam+Zeedijk+22%2C+Amsterdam"
+        ]
+      ],
+      "alt": "비가 많이 오면 국립미술관에서 H’ART까지는 택시로 이동해도 좋아요. H’ART 관람 후에는 Waterlooplein역에서 중앙역 방향 메트로를 타고 호텔로 돌아가세요."
+    },
+    {
+      "date": "2026-12-31",
+      "short": "12.31",
+      "dow": "THU",
+      "ko": "목요일",
+      "title": "운하 골목과 반 고흐, 새해의 밤",
+      "english": "A night to remember",
+      "subtitle": "아침엔 나인 스트리트, 오후엔 반 고흐. 호텔에서 쉬고 새해를 맞으러 나가요.",
+      "city": "암스테르담",
+      "theme": "nye",
+      "tag": "CONFIRMED",
+      "stay": "DoubleTree by Hilton Amsterdam Centraal Station",
+      "transit": [
+        {
+          "a": "DoubleTree by Hilton Amsterdam Centraal Station, Oosterdoksstraat 4",
+          "b": "담락 운하와 담 광장",
+          "mode": "walking",
+          "duration": "호텔에서 도보 약 1.4km · 사진 포함",
+          "detail": "중앙역 앞에서 Damrak을 따라 남쪽으로 걸어요. 유람선 선착장 건너편 물가의 집들을 찍고 Beursplein을 지나 왕궁이 있는 담 광장까지 가세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Dam+Square%2C+Amsterdam&travelmode=walking&waypoints=Damrak+Amsterdam%7CBeursplein+Amsterdam"
+        },
+        {
+          "a": "Dam Square, Amsterdam",
+          "b": "나인 스트리트 · 운하와 편집숍",
+          "mode": "walking",
+          "duration": "담 광장에서 도보 약 1.3km",
+          "detail": "Paleisstraat를 지나 Hartenstraat로 들어가요. 헤렌흐라흐트와 케이저르흐라흐트 다리에서 사진을 찍고 남쪽 Runstraat 11의 Skins에 들러요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Dam+Square%2C+Amsterdam&destination=Runstraat+11%2C+Amsterdam&travelmode=walking&waypoints=Hartenstraat+Amsterdam%7CKeizersgracht+%26+Hartenstraat+Amsterdam"
+        },
+        {
+          "a": "Runstraat 11, Amsterdam",
+          "b": "브런치 · PANCAKES Amsterdam",
+          "mode": "walking",
+          "duration": "도보 약 300m · Berenstraat 38",
+          "detail": "나인 스트리트 지점에서 네덜란드식 팬케이크나 한입 크기의 포퍼르처스를 먹어요. 11:20에도 입장하지 못했다면 근처에서 샌드위치를 사서 시간을 확보하세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Runstraat+11%2C+Amsterdam&destination=Berenstraat+38%2C+Amsterdam&travelmode=walking"
+        },
+        {
+          "a": "Berenstraat 38, Amsterdam",
+          "b": "레이체 광장을 거쳐 미술관으로",
+          "mode": "walking",
+          "duration": "도보 약 2km · 30~40분 + 입장 여유",
+          "detail": "Prinsengracht를 따라 남쪽으로 걸어 Leidsestraat에서 우회전하세요. Leidseplein을 지나 다리를 건너고, Paulus Potterstraat를 따라간 뒤 Museumplein 6의 유리 입구를 찾으세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Berenstraat+38%2C+Amsterdam&destination=Van+Gogh+Museum%2C+Museumplein+6%2C+Amsterdam&travelmode=walking&waypoints=Prinsengracht+%26+Leidsestraat+Amsterdam%7CLeidseplein%2C+Amsterdam%7CPaulus+Potterstraat+Amsterdam"
+        },
+        {
+          "a": "Van Gogh Museum, Museumplein 6, Amsterdam",
+          "b": "2번 트램으로 중앙역 복귀",
+          "mode": "transit",
+          "duration": "Museumplein 정류장 → Centraal Station",
+          "detail": "정류장 전광판에서 Centraal Station 방향을 확인하고 2번 트램에 타세요. 내릴 때도 승차할 때와 같은 카드로 태그해요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Van+Gogh+Museum%2C+Museumplein+6%2C+Amsterdam&destination=Amsterdam+Centraal+Station&travelmode=transit"
+        },
+        {
+          "a": "Amsterdam Centraal Station",
+          "b": "알버트 하인 · 귀국 선물 장보기",
+          "mode": "walking",
+          "duration": "중앙역에서 도보 약 400m · Prins Hendrikkade 20",
+          "detail": "토니스 초콜릿과 장 바통 마요네즈, 스트룹와플을 비교해요. 이 지점은 31일 19시에 닫아요. 짐은 호텔로 곧바로 가져가세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Amsterdam+Centraal+Station&destination=Prins+Hendrikkade+20%2C+Amsterdam&travelmode=walking"
+        },
+        {
+          "a": "Prins Hendrikkade 20, Amsterdam",
+          "b": "호텔에서 저녁과 휴식",
+          "mode": "walking",
+          "duration": "마트에서 도보 약 1km · 15~20분",
+          "detail": "호텔에서 발을 쉬고 18시쯤 이른 저녁을 먹어요. 젖은 양말을 갈아 신고 휴대폰을 충전하세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Prins+Hendrikkade+20%2C+Amsterdam&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&travelmode=walking"
+        },
+        {
+          "a": "DoubleTree by Hilton Amsterdam Centraal Station, Oosterdoksstraat 4",
+          "b": "호텔에서 뮤지엄플레인까지",
+          "mode": "walking",
+          "duration": "도보 약 3.5~4km · 인파 포함 60~75분",
+          "detail": "담락 → 담 광장 → Spui → Leidsestraat → Leidseplein을 따라 큰길로 걸어요. 광장에 가까워지면 지도보다 행사장 통제선과 안내 요원을 우선하세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Museumplein%2C+Amsterdam&travelmode=walking&waypoints=Dam+Square%2C+Amsterdam%7CSpui+Amsterdam%7CLeidseplein%2C+Amsterdam"
+        },
+        {
+          "a": "Museumplein, Amsterdam",
+          "b": "1월 1일 · 더블트리 귀가",
+          "mode": "walking",
+          "duration": "도보 약 3.5~4km · 통제 시 더 소요",
+          "detail": "레이체 광장과 담 광장을 지나 중앙역 쪽으로 돌아와요. 출구가 막히면 밀집 구간을 피하고 현장 안내에 따라 이동하세요.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Museumplein%2C+Amsterdam&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&travelmode=walking&waypoints=Leidseplein%2C+Amsterdam%7CSpui+Amsterdam%7CDam+Square%2C+Amsterdam"
+        }
+      ],
+      "warning": "반 고흐 13:15 예약 확정. 12:10까지 점심을 마치세요. GVB 버스·트램·메트로는 20시에 운행을 멈춰요.",
+      "hotel": "더블트리 · 3박째",
+      "routeinfo": "더블트리 → 담 광장 → 나인 스트리트 → 반 고흐 → 중앙역 → 더블트리 → 뮤지엄플레인 → 더블트리",
+      "mood": "13:15 예약 확정 · 23:55 카운트다운",
+      "spots": [
+        {
+          "날짜": "2026-12-31",
+          "순서": "1",
+          "장소명": "담락 운하와 담 광장",
+          "Google지도용주소": "Dam Square, Amsterdam",
+          "유형": "오전",
+          "추천시간": "09:15 – 09:55",
+          "방문팁": "중앙역 앞에서 Damrak을 따라 남쪽으로 걸어요. 유람선 선착장 건너편 물가의 집들을 찍고 Beursplein을 지나 왕궁이 있는 담 광장까지 가세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Dam+Square%2C+Amsterdam",
+          "detail": "중앙역 앞에서 Damrak을 따라 남쪽으로 걸어요. 유람선 선착장 건너편 물가의 집들을 찍고 Beursplein을 지나 왕궁이 있는 담 광장까지 가세요.",
+          "time": "09:15 – 09:55",
+          "status": "",
+          "official": "",
+          "kind": "오전",
+          "optional": false,
+          "uid": "2026-12-31-3",
+          "group": 0,
+          "move": "호텔에서 도보 약 1.4km · 사진 포함",
+          "more": "POPtravel의 중앙역~담 광장 구간에서 호텔 반대편으로 돌아가는 골목은 덜어냈어요. 왕궁은 외관만 보고 서쪽 Paleisstraat로 이동해요.",
+          "links": [
+            [
+              "담락 02:05",
+              "https://www.youtube.com/watch?v=Ss7CuJy9x-U&t=125s"
+            ],
+            [
+              "담 광장 22:46",
+              "https://www.youtube.com/watch?v=Ss7CuJy9x-U&t=1366s"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Dam+Square%2C+Amsterdam&travelmode=walking&waypoints=Damrak+Amsterdam%7CBeursplein+Amsterdam",
+          "goods": "",
+          "short": "담 광장"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "2",
+          "장소명": "나인 스트리트 · 운하와 편집숍",
+          "Google지도용주소": "Runstraat 11, Amsterdam",
+          "유형": "오전",
+          "추천시간": "09:55 – 10:50",
+          "방문팁": "Paleisstraat를 지나 Hartenstraat로 들어가요. 헤렌흐라흐트와 케이저르흐라흐트 다리에서 사진을 찍고 남쪽 Runstraat 11의 Skins에 들러요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Runstraat+11%2C+Amsterdam",
+          "detail": "Paleisstraat를 지나 Hartenstraat로 들어가요. 헤렌흐라흐트와 케이저르흐라흐트 다리에서 사진을 찍고 남쪽 Runstraat 11의 Skins에 들러요.",
+          "time": "09:55 – 10:50",
+          "status": "",
+          "official": "",
+          "kind": "오전",
+          "optional": false,
+          "uid": "2026-12-31-4",
+          "group": 0,
+          "move": "담 광장에서 도보 약 1.3km",
+          "more": "Rosa Viola 영상의 나인 스트리트 구간이에요. Skins의 12월 31일 공지 시간은 10~17시예요. 미술관에 맡기기 어려운 큰 쇼핑백은 만들지 않는 편이 좋아요.",
+          "links": [
+            [
+              "쇼핑 영상 01:45",
+              "https://www.youtube.com/watch?v=k0BtXbt0guI&t=105s"
+            ],
+            [
+              "Skins 연말 영업",
+              "https://www.skins.nl/en/boutiques/amsterdam-negen-straatjes"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Dam+Square%2C+Amsterdam&destination=Runstraat+11%2C+Amsterdam&travelmode=walking&waypoints=Hartenstraat+Amsterdam%7CKeizersgracht+%26+Hartenstraat+Amsterdam",
+          "goods": "",
+          "short": "나인 스트리트"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "3",
+          "장소명": "브런치 · PANCAKES Amsterdam",
+          "Google지도용주소": "Berenstraat 38, Amsterdam",
+          "유형": "오전",
+          "추천시간": "10:55 – 12:10",
+          "방문팁": "나인 스트리트 지점에서 네덜란드식 팬케이크나 한입 크기의 포퍼르처스를 먹어요. 11:20에도 입장하지 못했다면 근처에서 샌드위치를 사서 시간을 확보하세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Berenstraat+38%2C+Amsterdam",
+          "detail": "나인 스트리트 지점에서 네덜란드식 팬케이크나 한입 크기의 포퍼르처스를 먹어요. 11:20에도 입장하지 못했다면 근처에서 샌드위치를 사서 시간을 확보하세요.",
+          "time": "10:55 – 12:10",
+          "status": "",
+          "official": "",
+          "kind": "오전",
+          "optional": false,
+          "uid": "2026-12-31-5",
+          "group": 0,
+          "move": "도보 약 300m · Berenstraat 38",
+          "more": "평소 목요일 09~16시, 연말 변동 가능. 1인 예산은 음료 포함 €15~25로 잡았어요. 식사를 일찍 마치면 운하 쪽에서 조금 더 쉬어도 돼요.",
+          "links": [
+            [
+              "매장·메뉴",
+              "https://pancakes.amsterdam/locations/pancakes-amsterdam-negen-straatjes"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Runstraat+11%2C+Amsterdam&destination=Berenstraat+38%2C+Amsterdam&travelmode=walking",
+          "goods": "",
+          "short": "브런치"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "4",
+          "장소명": "레이체 광장을 거쳐 미술관으로",
+          "Google지도용주소": "Van Gogh Museum, Museumplein 6, Amsterdam",
+          "유형": "오후",
+          "추천시간": "12:10 – 13:00",
+          "방문팁": "Prinsengracht를 따라 남쪽으로 걸어 Leidsestraat에서 우회전하세요. Leidseplein을 지나 다리를 건너고, Paulus Potterstraat를 따라간 뒤 Museumplein 6의 유리 입구를 찾으세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Van+Gogh+Museum%2C+Museumplein+6%2C+Amsterdam",
+          "detail": "Prinsengracht를 따라 남쪽으로 걸어 Leidsestraat에서 우회전하세요. Leidseplein을 지나 다리를 건너고, Paulus Potterstraat를 따라간 뒤 Museumplein 6의 유리 입구를 찾으세요.",
+          "time": "12:10 – 13:00",
+          "status": "",
+          "official": "",
+          "kind": "오후",
+          "optional": false,
+          "uid": "2026-12-31-6",
+          "group": 1,
+          "move": "도보 약 2km · 30~40분 + 입장 여유",
+          "more": "12:35까지 레이체 광장에 도착하는 게 목표예요. 길이 미끄러우면 광장에서 Museumplein 방향 2번 트램 운행 여부를 확인하세요. 미술관 입구 앞에서는 예약 바코드를 미리 열어두세요.",
+          "links": [
+            [
+              "레이체 광장 1:37:47",
+              "https://www.youtube.com/watch?v=Ss7CuJy9x-U&t=5867s"
+            ],
+            [
+              "미술관 입구",
+              "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Berenstraat+38%2C+Amsterdam&destination=Van+Gogh+Museum%2C+Museumplein+6%2C+Amsterdam&travelmode=walking&waypoints=Prinsengracht+%26+Leidsestraat+Amsterdam%7CLeidseplein%2C+Amsterdam%7CPaulus+Potterstraat+Amsterdam",
+          "goods": "",
+          "short": "레이체 광장"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "5",
+          "장소명": "반 고흐 미술관",
+          "Google지도용주소": "Van Gogh Museum, Museumplein 6, Amsterdam",
+          "유형": "오후",
+          "추천시간": "13:15 – 15:45",
+          "방문팁": "〈감자 먹는 사람들〉의 어두운 빛에서 〈해바라기〉의 노랑, 〈꽃 피는 아몬드 나무〉의 하늘색으로 이어지는 변화를 보세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Van+Gogh+Museum%2C+Museumplein+6%2C+Amsterdam",
+          "detail": "〈감자 먹는 사람들〉의 어두운 빛에서 〈해바라기〉의 노랑, 〈꽃 피는 아몬드 나무〉의 하늘색으로 이어지는 변화를 보세요.",
+          "time": "13:15 – 15:45",
+          "status": "예약 확정",
+          "official": "",
+          "kind": "오후",
+          "optional": false,
+          "uid": "2026-12-31-1",
+          "group": 1,
+          "move": "Museumplein 6 · 12월 31일 09~17시",
+          "more": "13:15~14:35 상설전 → 14:35~15:15 휘슬러 특별전 또는 요시토시의 달 판화 중 하나 → 15:15~15:45 숍과 휴식. 작품 위치와 대여 여부는 입구에서 확인하세요. 큰 배낭과 캐리어는 호텔에 두세요.",
+          "links": [
+            [
+              "진행 중인 전시",
+              "https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions"
+            ],
+            [
+              "관람 안내",
+              "https://www.vangoghmuseum.nl/ko/visitor-information-korean"
+            ]
+          ],
+          "dir": "",
+          "goods": "반 고흐",
+          "short": "반 고흐"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "6",
+          "장소명": "2번 트램으로 중앙역 복귀",
+          "Google지도용주소": "Amsterdam Centraal Station",
+          "유형": "오후",
+          "추천시간": "15:45 – 16:30",
+          "방문팁": "정류장 전광판에서 Centraal Station 방향을 확인하고 2번 트램에 타세요. 내릴 때도 승차할 때와 같은 카드로 태그해요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Amsterdam+Centraal+Station",
+          "detail": "정류장 전광판에서 Centraal Station 방향을 확인하고 2번 트램에 타세요. 내릴 때도 승차할 때와 같은 카드로 태그해요.",
+          "time": "15:45 – 16:30",
+          "status": "",
+          "official": "",
+          "kind": "오후",
+          "optional": false,
+          "uid": "2026-12-31-7",
+          "group": 1,
+          "move": "Museumplein 정류장 → Centraal Station",
+          "more": "행사 준비로 정류장을 통제하면 Vijzelgracht역까지 약 15~20분 걸어 M52 Noord 방향으로 중앙역까지 이동해요.",
+          "links": [
+            [
+              "당일 운행",
+              "https://www.gvb.nl/en/travel-information/journey-planner"
+            ],
+            [
+              "우회 도보",
+              "https://www.google.com/maps/dir/?api=1&origin=Van+Gogh+Museum%2C+Museumplein+6%2C+Amsterdam&destination=Vijzelgracht+metro+station%2C+Amsterdam&travelmode=walking"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Van+Gogh+Museum%2C+Museumplein+6%2C+Amsterdam&destination=Amsterdam+Centraal+Station&travelmode=transit",
+          "goods": "",
+          "short": "중앙역"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "7",
+          "장소명": "알버트 하인 · 귀국 선물 장보기",
+          "Google지도용주소": "Prins Hendrikkade 20, Amsterdam",
+          "유형": "오후",
+          "추천시간": "16:30 – 17:00",
+          "방문팁": "토니스 초콜릿과 장 바통 마요네즈, 스트룹와플을 비교해요. 이 지점은 31일 19시에 닫아요. 짐은 호텔로 곧바로 가져가세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Prins+Hendrikkade+20%2C+Amsterdam",
+          "detail": "토니스 초콜릿과 장 바통 마요네즈, 스트룹와플을 비교해요. 이 지점은 31일 19시에 닫아요. 짐은 호텔로 곧바로 가져가세요.",
+          "time": "16:30 – 17:00",
+          "status": "선택",
+          "official": "",
+          "kind": "오후",
+          "optional": true,
+          "uid": "2026-12-31-8",
+          "group": 1,
+          "move": "중앙역에서 도보 약 400m · Prins Hendrikkade 20",
+          "more": "이 지점 12월 30일은 08~22시, 31일은 08~19시예요. 재고는 지점마다 달라요. 귀가가 늦어졌다면 마트를 건너뛰세요.",
+          "links": [
+            [
+              "지점 시간",
+              "https://www.ah.nl/winkels/nederland/amsterdam/prins-hendrikkade-20/1040"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Amsterdam+Centraal+Station&destination=Prins+Hendrikkade+20%2C+Amsterdam&travelmode=walking",
+          "goods": "Albert Heijn",
+          "short": "마트"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "8",
+          "장소명": "호텔에서 저녁과 휴식",
+          "Google지도용주소": "DoubleTree by Hilton Amsterdam Centraal Station, Oosterdoksstraat 4",
+          "유형": "오후",
+          "추천시간": "17:00 – 20:55",
+          "방문팁": "호텔에서 발을 쉬고 18시쯤 이른 저녁을 먹어요. 젖은 양말을 갈아 신고 휴대폰을 충전하세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4",
+          "detail": "호텔에서 발을 쉬고 18시쯤 이른 저녁을 먹어요. 젖은 양말을 갈아 신고 휴대폰을 충전하세요.",
+          "time": "17:00 – 20:55",
+          "status": "",
+          "official": "",
+          "kind": "오후",
+          "optional": false,
+          "uid": "2026-12-31-9",
+          "group": 1,
+          "move": "마트에서 도보 약 1km · 15~20분",
+          "more": "연말 특별 메뉴나 예약 여부를 프런트에서 확인하세요. 20시부터 대중교통이 멈추므로 식사 때문에 다른 동네로 이동하지 않는 게 좋아요.",
+          "links": [
+            [
+              "호텔 식당",
+              "https://www.hilton.com/en/hotels/amscsdi-doubletree-amsterdam-centraal-station/dining/"
+            ],
+            [
+              "시 교통 공지",
+              "https://www.amsterdam.nl/english/en/new-years-eve-amsterdam"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Prins+Hendrikkade+20%2C+Amsterdam&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&travelmode=walking",
+          "goods": "",
+          "short": "호텔 휴식"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "9",
+          "장소명": "호텔에서 뮤지엄플레인까지",
+          "Google지도용주소": "Museumplein, Amsterdam",
+          "유형": "밤",
+          "추천시간": "20:55 – 22:00",
+          "방문팁": "담락 → 담 광장 → Spui → Leidsestraat → Leidseplein을 따라 큰길로 걸어요. 광장에 가까워지면 지도보다 행사장 통제선과 안내 요원을 우선하세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Museumplein%2C+Amsterdam",
+          "detail": "담락 → 담 광장 → Spui → Leidsestraat → Leidseplein을 따라 큰길로 걸어요. 광장에 가까워지면 지도보다 행사장 통제선과 안내 요원을 우선하세요.",
+          "time": "20:55 – 22:00",
+          "status": "도보",
+          "official": "",
+          "kind": "밤",
+          "optional": false,
+          "uid": "2026-12-31-10",
+          "group": 2,
+          "move": "도보 약 3.5~4km · 인파 포함 60~75분",
+          "more": "혼자라면 들어갈 때 돌아갈 방향과 눈에 띄는 건물을 저장해두세요. 유리병은 금지되고 가방 검사가 있을 수 있어요. 장 본 물건은 숙소에 두세요.",
+          "links": [
+            [
+              "행사 규칙",
+              "https://electricfireworks.nl/house-rules/"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Museumplein%2C+Amsterdam&travelmode=walking&waypoints=Dam+Square%2C+Amsterdam%7CSpui+Amsterdam%7CLeidseplein%2C+Amsterdam",
+          "goods": "",
+          "short": "광장으로"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "10",
+          "장소명": "Electric Fireworks",
+          "Google지도용주소": "Museumplein, Amsterdam",
+          "유형": "밤",
+          "추천시간": "22:00 – 00:10",
+          "방문팁": "22시 음악 시작, 23시 라이브 공연, 23:55 카운트다운, 자정에 빛과 불꽃 쇼가 시작돼요. 00:10~00:30은 선택할 수 있는 애프터파티예요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Museumplein%2C+Amsterdam",
+          "detail": "22시 음악 시작, 23시 라이브 공연, 23:55 카운트다운, 자정에 빛과 불꽃 쇼가 시작돼요. 00:10~00:30은 선택할 수 있는 애프터파티예요.",
+          "time": "22:00 – 00:10",
+          "status": "무료",
+          "official": "",
+          "kind": "밤",
+          "optional": false,
+          "uid": "2026-12-31-2",
+          "group": 2,
+          "move": "뮤지엄플레인 · 무료 · 티켓 불필요",
+          "more": "한가운데보다 나갈 길이 보이는 가장자리에서 관람하세요. 진입이 제한되면 다른 인파를 따라 무리하게 들어가지 말고 현장 안내를 따르세요.",
+          "links": [
+            [
+              "행사 프로그램",
+              "https://electricfireworks.nl/"
+            ],
+            [
+              "암스테르담시",
+              "https://activiteiten.amsterdam.nl/activiteiten/2026/12/vier-jaarwisseling-museumplein/"
+            ]
+          ],
+          "dir": "",
+          "goods": "",
+          "short": "카운트다운"
+        },
+        {
+          "날짜": "2026-12-31",
+          "순서": "11",
+          "장소명": "1월 1일 · 더블트리 귀가",
+          "Google지도용주소": "DoubleTree by Hilton Amsterdam Centraal Station, Oosterdoksstraat 4",
+          "유형": "밤",
+          "추천시간": "00:10 – 01:20",
+          "방문팁": "레이체 광장과 담 광장을 지나 중앙역 쪽으로 돌아와요. 출구가 막히면 밀집 구간을 피하고 현장 안내에 따라 이동하세요.",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4",
+          "detail": "레이체 광장과 담 광장을 지나 중앙역 쪽으로 돌아와요. 출구가 막히면 밀집 구간을 피하고 현장 안내에 따라 이동하세요.",
+          "time": "00:10 – 01:20",
+          "status": "",
+          "official": "",
+          "kind": "밤",
+          "optional": false,
+          "uid": "2026-12-31-11",
+          "group": 2,
+          "move": "도보 약 3.5~4km · 통제 시 더 소요",
+          "more": "야간버스와 M52·M54는 01:30부터 운행을 재개해요. 바로 탈 수 있다는 뜻은 아니므로 시간표를 확인하세요. 다음 날은 11시 잔세스칸스 출발을 목표로 해요.",
+          "links": [
+            [
+              "귀가 교통",
+              "https://www.amsterdam.nl/english/en/new-years-eve-amsterdam"
+            ],
+            [
+              "실시간 경로",
+              "https://www.gvb.nl/en/travel-information/journey-planner"
+            ]
+          ],
+          "dir": "https://www.google.com/maps/dir/?api=1&origin=Museumplein%2C+Amsterdam&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&travelmode=walking&waypoints=Leidseplein%2C+Amsterdam%7CSpui+Amsterdam%7CDam+Square%2C+Amsterdam",
+          "goods": "",
+          "short": "호텔"
+        }
+      ],
+      "illustratedMap": {
+        "img": "assets/day-03-newyear.svg",
+        "summary": "더블트리 → 담 광장 → 나인 스트리트 → 반 고흐 → 중앙역 → 더블트리 → 뮤지엄플레인 → 더블트리",
+        "link": "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Berenstraat+38%2C+Amsterdam&travelmode=walking&waypoints=Damrak+Amsterdam%7CDam+Square%2C+Amsterdam%7CHartenstraat+Amsterdam"
+      },
+      "groups": [
+        [
+          "오전",
+          "담 광장과 나인 스트리트",
+          "09:15 – 12:10",
+          "호텔에서 서쪽으로 걸어 쇼핑 골목을 지나고, 점심 뒤에는 남쪽 미술관으로 내려가요.",
+          "street"
+        ],
+        [
+          "오후",
+          "반 고흐와 호텔 휴식",
+          "12:10 – 20:55",
+          "미술관을 나오면 중앙역으로 돌아와 무거운 장을 보고 호텔에서 쉬어요.",
+          "hotel"
+        ],
+        [
+          "밤",
+          "뮤지엄플레인 카운트다운",
+          "20:55 – 다음 날 01:20",
+          "왕복 약 7~8km를 걸어요. 자정 직후에는 현장 안내에 따라 이동하세요.",
+          "fireworks"
+        ]
+      ],
+      "tools": [
+        [
+          "아침 산책",
+          "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Berenstraat+38%2C+Amsterdam&travelmode=walking&waypoints=Damrak+Amsterdam%7CDam+Square%2C+Amsterdam%7CHartenstraat+Amsterdam"
+        ],
+        [
+          "점심 후 미술관",
+          "https://www.google.com/maps/dir/?api=1&origin=Berenstraat+38%2C+Amsterdam&destination=Van+Gogh+Museum%2C+Museumplein+6%2C+Amsterdam&travelmode=walking&waypoints=Prinsengracht+%26+Leidsestraat+Amsterdam%7CLeidseplein%2C+Amsterdam"
+        ],
+        [
+          "밤에 광장으로",
+          "https://www.google.com/maps/dir/?api=1&origin=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&destination=Museumplein%2C+Amsterdam&travelmode=walking&waypoints=Dam+Square%2C+Amsterdam%7CSpui+Amsterdam%7CLeidseplein%2C+Amsterdam"
+        ],
+        [
+          "호텔 귀갓길",
+          "https://www.google.com/maps/dir/?api=1&origin=Museumplein%2C+Amsterdam&destination=DoubleTree+by+Hilton+Amsterdam+Centraal+Station%2C+Oosterdoksstraat+4&travelmode=walking&waypoints=Leidseplein%2C+Amsterdam%7CSpui+Amsterdam%7CDam+Square%2C+Amsterdam"
+        ]
+      ],
+      "alt": "비나 피로가 심하면 오전 산책을 생략하고 12:05까지 호텔에서 출발해 중앙역에서 2번 트램을 타세요. 밤에 이동하기 어렵다면 23:55부터 RTL 생중계로 카운트다운을 볼 수 있어요."
+    },
+    {
+      "date": "2027-01-01",
+      "short": "01.01",
+      "dow": "FRI",
+      "ko": "금요일",
+      "title": "풍차마을에서 잔담까지",
+      "english": "Windmills & little houses",
+      "subtitle": "전날 카운트다운을 즐긴 뒤, 늦은 오전부터 전통 네덜란드 풍경을 만나요.",
+      "city": "잔세스칸스 / 잔담",
+      "theme": "wind",
+      "tag": "DAY TRIP",
+      "stay": "DoubleTree by Hilton Amsterdam Centraal Station",
+      "transit": [
+        {
+          "a": "Amsterdam Centraal",
+          "b": "Zaandijk Zaanse Schans",
+          "mode": "NS 기차",
+          "duration": "약 17~20분",
+          "detail": "11시 이후 출발 기준. 신년 특별시간표는 NS 앱으로 재확인.",
+          "url": "https://www.ns.nl/en/journeyplanner/"
+        },
+        {
+          "a": "Zaandijk역",
+          "b": "Zaanse Schans",
+          "mode": "도보",
+          "duration": "약 1.5km · 18~20분",
+          "detail": "풍차마을까지 걸어가면서 마을 풍경 감상.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Zaandijk+Zaanse+Schans+Station&destination=Zaanse+Schans&travelmode=walking"
+        },
+        {
+          "a": "Zaandijk역",
+          "b": "Zaandam역",
+          "mode": "NS 기차",
+          "duration": "약 6~10분",
+          "detail": "돌아가는 길에 Zaandam역에서 하차해 인텔 호텔 외관과 상점거리 산책.",
+          "url": "https://www.ns.nl/en/journeyplanner/"
+        },
+        {
+          "a": "Zaandam역",
+          "b": "Amsterdam Centraal",
+          "mode": "NS 기차",
+          "duration": "약 12~15분",
+          "detail": "1월 1일 상점은 휴무 가능성이 높아 건축·산책 위주.",
+          "url": "https://www.ns.nl/en/journeyplanner/"
+        }
+      ],
+      "warning": "De Kat 풍차 1월 1일 공식 특별 운영 09:30~16:00. 풍차 내부 계단이 가파르고, 일부 박물관·상점은 공휴일 휴무.",
+      "hotel": "더블트리 · 4박째",
+      "routeinfo": "중앙역 → 잔세스칸스 → 잔담 → 중앙역",
+      "mood": "기차 근교 · 산책 · 사진",
+      "spots": [
+        {
+          "날짜": "2027-01-01",
+          "순서": "1",
+          "장소명": "Amsterdam Centraal (출발역)",
+          "Google지도용주소": "Amsterdam Centraal Station, Stationsplein, Amsterdam, Netherlands",
+          "유형": "교통",
+          "추천시간": "11:00 출발 목표",
+          "방문팁": "Zaandijk Zaanse Schans행 열차; 새해 첫날 특별 시간표 확인",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Amsterdam%20Centraal%20Station%2C%20Stationsplein%2C%20Amsterdam%2C%20Netherlands",
+          "detail": "Zaandijk Zaanse Schans행 열차; 새해 첫날 특별 시간표 확인",
+          "time": "11:00 출발 목표",
+          "status": "일정",
+          "official": "",
+          "kind": "교통",
+          "optional": false,
+          "uid": "2027-01-01-1"
+        },
+        {
+          "날짜": "2027-01-01",
+          "순서": "2",
+          "장소명": "Zaandijk Zaanse Schans 역",
+          "Google지도용주소": "Zaandijk Zaanse Schans Station, Zaandijk, Netherlands",
+          "유형": "교통",
+          "추천시간": "11:20 전후",
+          "방문팁": "풍차마을까지 도보 약 1.5km",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Zaandijk%20Zaanse%20Schans%20Station%2C%20Zaandijk%2C%20Netherlands",
+          "detail": "풍차마을까지 도보 약 1.5km",
+          "time": "11:20 전후",
+          "status": "일정",
+          "official": "",
+          "kind": "교통",
+          "optional": false,
+          "uid": "2027-01-01-2"
+        },
+        {
+          "날짜": "2027-01-01",
+          "순서": "3",
+          "장소명": "Zaanse Schans (잔세스칸스)",
+          "Google지도용주소": "Zaanse Schans, Schansend 7, Zaandam, Netherlands",
+          "유형": "관광",
+          "추천시간": "12:00~14:00 예정",
+          "방문팁": "풍차·목조주택 산책; 공휴일 일부 박물관 휴무",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Zaanse%20Schans%2C%20Schansend%207%2C%20Zaandam%2C%20Netherlands",
+          "detail": "풍차와 초록색 목조주택이 있는 전통 마을. 야외 산책은 무료, 일부 박물관은 신정 휴무.",
+          "time": "11:50~14:00",
+          "status": "무료 산책",
+          "official": "https://www.dezaanseschans.nl/en/",
+          "kind": "관광",
+          "optional": false,
+          "uid": "2027-01-01-3"
+        },
+        {
+          "날짜": "2027-01-01",
+          "순서": "4",
+          "장소명": "De Kat (안료 풍차)",
+          "Google지도용주소": "De Kat, Kalverringdijk 29, Zaandam, Netherlands",
+          "유형": "관광",
+          "추천시간": "12:40~13:30 예정",
+          "방문팁": "풍차 내부 관람은 유료; 신정 특별 운영과 안전 확인",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=De%20Kat%2C%20Kalverringdijk%2029%2C%20Zaandam%2C%20Netherlands",
+          "detail": "색을 만드는 전통 풍차. 1월 1일 특별 운영 09:30~16:00, 성인 €7.50. 내부 계단이 가파릅니다.",
+          "time": "12:40~13:30",
+          "status": "현장 유료",
+          "official": "https://www.verfmolendekat.com/en/drop-by/practical-information/",
+          "kind": "관광",
+          "optional": false,
+          "uid": "2027-01-01-4"
+        },
+        {
+          "날짜": "2027-01-01",
+          "순서": "5",
+          "장소명": "Zaandam 역 (잔담)",
+          "Google지도용주소": "Zaandam Station, Zaandam, Netherlands",
+          "유형": "교통",
+          "추천시간": "15:00 전후",
+          "방문팁": "Zaandijk Zaanse Schans역에서 기차 이동, 암스테르담 복귀 시 이용",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Zaandam%20Station%2C%20Zaandam%2C%20Netherlands",
+          "detail": "Zaandijk Zaanse Schans역에서 기차 이동, 암스테르담 복귀 시 이용",
+          "time": "15:00 전후",
+          "status": "일정",
+          "official": "",
+          "kind": "교통",
+          "optional": false,
+          "uid": "2027-01-01-5"
+        },
+        {
+          "날짜": "2027-01-01",
+          "순서": "6",
+          "장소명": "Inntel Hotels Amsterdam Zaandam (건축물)",
+          "Google지도용주소": "Inntel Hotels Amsterdam Zaandam, Provincialeweg 102, Zaandam, Netherlands",
+          "유형": "건축",
+          "추천시간": "15:00~15:30 예정",
+          "방문팁": "겹겹이 쌓은 초록색 주택 형태의 대표 포토스팟",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Inntel%20Hotels%20Amsterdam%20Zaandam%2C%20Provincialeweg%20102%2C%20Zaandam%2C%20Netherlands",
+          "detail": "초록색 전통 가옥을 여러 겹 쌓은 것 같은 독특한 호텔 외관. 잔담 대표 포토스팟.",
+          "time": "15:00~15:30",
+          "status": "외관 무료",
+          "official": "",
+          "kind": "건축",
+          "optional": false,
+          "uid": "2027-01-01-6"
+        },
+        {
+          "날짜": "2027-01-01",
+          "순서": "7",
+          "장소명": "Stadhuisplein (잔담 시청광장)",
+          "Google지도용주소": "Stadhuisplein, Zaandam, Netherlands",
+          "유형": "관광",
+          "추천시간": "15:15 예정",
+          "방문팁": "역 근처 현대적인 시청광장과 건축물",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Stadhuisplein%2C%20Zaandam%2C%20Netherlands",
+          "detail": "역 근처 현대적인 시청광장과 건축물",
+          "time": "15:15 예정",
+          "status": "일정",
+          "official": "",
+          "kind": "관광",
+          "optional": false,
+          "uid": "2027-01-01-7"
+        },
+        {
+          "날짜": "2027-01-01",
+          "순서": "8",
+          "장소명": "Gedempte Gracht (잔담 상점거리)",
+          "Google지도용주소": "Gedempte Gracht, Zaandam, Netherlands",
+          "유형": "관광",
+          "추천시간": "15:30~16:15 예정",
+          "방문팁": "상점가 거리 산책; 1월 1일 휴무 점포 많음",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Gedempte%20Gracht%2C%20Zaandam%2C%20Netherlands",
+          "detail": "운하 옆 상점가 산책. 1월 1일은 문 닫는 가게가 많아 쇼핑보다 거리 구경 위주.",
+          "time": "15:30~16:15",
+          "status": "공휴일",
+          "official": "",
+          "kind": "거리",
+          "optional": false,
+          "uid": "2027-01-01-8"
+        }
+      ],
+      "illustratedMap": {
+        "img": "assets/day-04-windmills.svg",
+        "summary": "중앙역 → Zaandijk → 잔세스칸스 → De Kat → Zaandam → 암스테르담",
+        "link": "https://www.google.com/maps/dir/?api=1&origin=Zaandijk+Zaanse+Schans+Station&destination=De+Kat+windmill+Zaandam&travelmode=walking",
+        "pins": [
+          [
+            "Zaandijk 역",
+            "Zaandijk Zaanse Schans station Netherlands",
+            124,
+            264
+          ],
+          [
+            "잔세스칸스",
+            "Zaanse Schans Schansend 7 Zaandam Netherlands",
+            353,
+            427
+          ],
+          [
+            "De Kat 풍차",
+            "De Kat windmill Kalverringdijk 29 Zaandam Netherlands",
+            489,
+            489
+          ],
+          [
+            "Zaandam 역",
+            "Zaandam station Netherlands",
+            608,
+            254
+          ],
+          [
+            "잔담 시내",
+            "Provincialeweg 102 Zaandam Netherlands",
+            899,
+            486
+          ],
+          [
+            "Amsterdam Centraal",
+            "Amsterdam Centraal Netherlands",
+            1037,
+            243
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "short": "01.02",
+      "dow": "SAT",
+      "ko": "토요일",
+      "title": "도시 자체가 갤러리",
+      "english": "Rotterdam in forms",
+      "subtitle": "조형물 6점과 데포, 현대건축을 하루에 모아요.",
+      "city": "로테르담",
+      "theme": "rotterdam",
+      "tag": "CITY WALK",
+      "stay": "DoubleTree by Hilton Amsterdam Centraal Station",
+      "transit": [
+        {
+          "a": "더블트리 호텔",
+          "b": "Rotterdam Centraal",
+          "mode": "도보 + NS 기차",
+          "duration": "약 75~90분",
+          "detail": "호텔에서 중앙역까지 5~7분. 일반 Intercity 직행을 우선 확인. 빠른 열차는 경로·추가요금 확인.",
+          "url": "https://www.ns.nl/en/journeyplanner/"
+        },
+        {
+          "a": "Rotterdam Centraal",
+          "b": "Rotterdam Blaak",
+          "mode": "도보 관광",
+          "duration": "약 7km · 순수 도보 83분",
+          "detail": "Santa Claus → Rodin → Sylvette → Depot → 카페 거리 → 다리 → 조형물 → Markthal → Cube Houses → Blaak.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Rotterdam+Centraal&destination=Depot+Boijmans+Van+Beuningen&travelmode=walking"
+        },
+        {
+          "a": "Rotterdam Blaak",
+          "b": "Amsterdam Centraal",
+          "mode": "NS 기차",
+          "duration": "편성에 따라 약 70~90분",
+          "detail": "Blaak에서 중앙역 경유가 필요할 수 있으니 NS 경로로 확인.",
+          "url": "https://www.ns.nl/en/journeyplanner/"
+        }
+      ],
+      "warning": "데포는 1/2 11:00~17:00 운영. 내부 방문은 시간 지정 예약 권장. 약 7km를 걷는 코스로 비·강풍이 심하면 에라스무스 다리 구간 축소.",
+      "hotel": "더블트리 · 마지막 밤",
+      "routeinfo": "중앙역 → 야외 조형물 → 데포 → 마르크트할 → Blaak",
+      "mood": "조형물 6점 · 데포 · 7km",
+      "spots": [
+        {
+          "날짜": "2027-01-02",
+          "순서": "1",
+          "장소명": "Rotterdam Centraal (로테르담 중앙역)",
+          "Google지도용주소": "Rotterdam Centraal Station, Stationsplein 2, Rotterdam, Netherlands",
+          "유형": "교통",
+          "추천시간": "10:30 도착 목표",
+          "방문팁": "Amsterdam Centraal에서 직행 NS 열차 또는 빠른 열차 시간표 확인",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Rotterdam%20Centraal%20Station%2C%20Stationsplein%202%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "Amsterdam Centraal에서 직행 NS 열차 또는 빠른 열차 시간표 확인",
+          "time": "10:30 도착 목표",
+          "status": "일정",
+          "official": "",
+          "kind": "교통",
+          "optional": false,
+          "uid": "2027-01-02-1"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "2",
+          "장소명": "Santa Claus — Paul McCarthy",
+          "Google지도용주소": "Santa Claus sculpture, Eendrachtsplein, Rotterdam, Netherlands",
+          "유형": "야외조각",
+          "추천시간": "10:40 예정",
+          "방문팁": "폴 매카시 산타클로스 조각",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Santa%20Claus%20sculpture%2C%20Eendrachtsplein%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "소비문화를 풍자하는 폴 매카시의 산타 조각.",
+          "time": "10:40",
+          "status": "무료",
+          "official": "",
+          "kind": "야외 조각",
+          "optional": false,
+          "uid": "2027-01-02-2"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "3",
+          "장소명": "L’Homme qui marche — Rodin",
+          "Google지도용주소": "L’Homme qui marche sculpture, Westersingel, Rotterdam, Netherlands",
+          "유형": "야외조각",
+          "추천시간": "10:50 예정",
+          "방문팁": "로댕 걷는 남자; Westersingel 조각 산책길",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Homme%20qui%20marche%20sculpture%2C%20Westersingel%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "로댕의 〈걷는 남자〉를 베스터싱얼 조각 산책로에서 감상.",
+          "time": "10:50",
+          "status": "무료",
+          "official": "",
+          "kind": "야외 조각",
+          "optional": false,
+          "uid": "2027-01-02-3"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "4",
+          "장소명": "Sylvette — Picasso/Carl Nesjar",
+          "Google지도용주소": "Sylvette sculpture, Westersingel, Rotterdam, Netherlands",
+          "유형": "야외조각",
+          "추천시간": "11:05 예정",
+          "방문팁": "피카소 디자인을 바탕으로 제작한 야외 조각",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Sylvette%20sculpture%2C%20Westersingel%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "피카소의 디자인을 바탕으로 제작된 대형 야외 조각.",
+          "time": "11:05",
+          "status": "무료",
+          "official": "",
+          "kind": "야외 조각",
+          "optional": false,
+          "uid": "2027-01-02-4"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "5",
+          "장소명": "Depot Boijmans Van Beuningen (데포)",
+          "Google지도용주소": "Depot Boijmans Van Beuningen, Museumpark 24, Rotterdam, Netherlands",
+          "유형": "건축·미술",
+          "추천시간": "11:30~12:45 예정",
+          "방문팁": "거울 외관·수장고·옥상; 내부 입장 시 티켓 예약 권장",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Depot%20Boijmans%20Van%20Beuningen%2C%20Museumpark%2024%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "거울 외관, 공개 수장고, 옥상 전망. 토요일 11:00~17:00, 내부 입장은 시간 지정 예약 추천.",
+          "time": "11:30~12:45",
+          "status": "예약 권장",
+          "official": "https://www.boijmans.nl/en/visit/opening-hours-and-tickets",
+          "kind": "건축",
+          "optional": false,
+          "uid": "2027-01-02-5"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "6",
+          "장소명": "Witte de Withstraat (카페거리)",
+          "Google지도용주소": "Witte de Withstraat, Rotterdam, Netherlands",
+          "유형": "맛집·거리",
+          "추천시간": "13:00~14:00 예정",
+          "방문팁": "점심·카페",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Witte%20de%20Withstraat%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "독립 카페와 레스토랑이 모여 있는 도심 거리. 점심과 커피를 한 번에 해결해요.",
+          "time": "13:00~14:00",
+          "status": "식사",
+          "official": "",
+          "kind": "거리",
+          "optional": false,
+          "uid": "2027-01-02-6"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "7",
+          "장소명": "Erasmusbrug (에라스무스 다리)",
+          "Google지도용주소": "Erasmusbrug, Willemsplein, Rotterdam, Netherlands",
+          "유형": "건축·관광",
+          "추천시간": "14:15~14:45 예정",
+          "방문팁": "마스강·스카이라인; 강풍 시 축소",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Erasmusbrug%2C%20Willemsplein%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "마스강을 가로지르는 로테르담 대표 랜드마크. 강풍·비가 심하면 구간을 줄이세요.",
+          "time": "14:15~14:45",
+          "status": "무료",
+          "official": "",
+          "kind": "건축",
+          "optional": false,
+          "uid": "2027-01-02-7"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "8",
+          "장소명": "De Verwoeste Stad (파괴된 도시)",
+          "Google지도용주소": "De Verwoeste Stad sculpture, Plein 1940, Rotterdam, Netherlands",
+          "유형": "야외조각",
+          "추천시간": "15:00 예정",
+          "방문팁": "오시프 자드킨 작품; 전쟁 추모 조형물",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=De%20Verwoeste%20Stad%20sculpture%2C%20Plein%201940%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "오시프 자드킨의 전쟁 추모 조각. 실제 위치는 Plein 1940.",
+          "time": "15:00",
+          "status": "무료",
+          "official": "",
+          "kind": "야외 조각",
+          "optional": false,
+          "uid": "2027-01-02-8"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "9",
+          "장소명": "Cascade — Atelier Van Lieshout",
+          "Google지도용주소": "Cascade sculpture, Churchillplein, Rotterdam, Netherlands",
+          "유형": "야외조각",
+          "추천시간": "15:15 예정",
+          "방문팁": "아틀리에 판 리스하우트 조각",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Cascade%20sculpture%2C%20Churchillplein%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "사람 형상들이 쌓여 흘러내리는 인상적인 대형 현대 조각.",
+          "time": "15:15",
+          "status": "무료",
+          "official": "",
+          "kind": "야외 조각",
+          "optional": false,
+          "uid": "2027-01-02-9"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "10",
+          "장소명": "Erasmus Statue (에라스무스 동상)",
+          "Google지도용주소": "Erasmus statue, Grotekerkplein, Rotterdam, Netherlands",
+          "유형": "야외조각",
+          "추천시간": "15:40 예정",
+          "방문팁": "라우렌스 교회 앞 에라스무스 동상",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Erasmus%20statue%2C%20Grotekerkplein%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "라우렌스 교회 주변 에라스무스 동상. 짧게 사진을 남기기 좋은 경유지.",
+          "time": "15:40",
+          "status": "무료",
+          "official": "",
+          "kind": "야외 조각",
+          "optional": false,
+          "uid": "2027-01-02-10"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "11",
+          "장소명": "Markthal (마르크트할)",
+          "Google지도용주소": "Markthal, Dominee Jan Scharpstraat 298, Rotterdam, Netherlands",
+          "유형": "건축·식사",
+          "추천시간": "16:00~16:40 예정",
+          "방문팁": "대형 실내 음식시장 및 천장 예술",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Markthal%2C%20Dominee%20Jan%20Scharpstraat%20298%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "거대한 아치형 실내 음식시장. 화려한 천장화와 간식, 치즈 구경 추천.",
+          "time": "16:00~16:40",
+          "status": "무료 입장",
+          "official": "",
+          "kind": "건축/먹거리",
+          "optional": false,
+          "uid": "2027-01-02-11"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "12",
+          "장소명": "Cube Houses / Kijk-Kubus (큐브하우스)",
+          "Google지도용주소": "Cube Houses, Overblaak 70, Rotterdam, Netherlands",
+          "유형": "건축",
+          "추천시간": "16:40~17:00 예정",
+          "방문팁": "노란 정육면체 건축; 견본주택 내부는 별도 티켓",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Cube%20Houses%2C%20Overblaak%2070%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "기울어진 노란색 주택. 외관은 무료, 견본주택 내부는 유료.",
+          "time": "16:40~17:00",
+          "status": "외관 무료",
+          "official": "",
+          "kind": "건축",
+          "optional": false,
+          "uid": "2027-01-02-12"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "13",
+          "장소명": "Oude Haven (옛 항구)",
+          "Google지도용주소": "Oude Haven, Gelderseplein, Rotterdam, Netherlands",
+          "유형": "관광",
+          "추천시간": "17:00~17:15 예정",
+          "방문팁": "로테르담 옛 항구와 카페",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Oude%20Haven%2C%20Gelderseplein%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "옛 배들과 현대 건축물이 어우러진 항구. 귀가 전 짧게 산책.",
+          "time": "17:00~17:15",
+          "status": "무료",
+          "official": "",
+          "kind": "산책",
+          "optional": false,
+          "uid": "2027-01-02-13"
+        },
+        {
+          "날짜": "2027-01-02",
+          "순서": "14",
+          "장소명": "Rotterdam Blaak 역",
+          "Google지도용주소": "Rotterdam Blaak station, Rotterdam, Netherlands",
+          "유형": "교통",
+          "추천시간": "17:15 이후",
+          "방문팁": "Blaak역에서 Rotterdam Centraal 또는 Amsterdam 방향 귀가",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Rotterdam%20Blaak%20station%2C%20Rotterdam%2C%20Netherlands",
+          "detail": "Blaak역에서 Rotterdam Centraal 또는 Amsterdam 방향 귀가",
+          "time": "17:15 이후",
+          "status": "일정",
+          "official": "",
+          "kind": "교통",
+          "optional": false,
+          "uid": "2027-01-02-14"
+        }
+      ],
+      "illustratedMap": {
+        "img": "assets/day-05-rotterdam.svg",
+        "summary": "중앙역 → 조형물 → 데포 → 카페거리 → 에라스무스 다리 → 마르크트할 → 큐브하우스 → Blaak",
+        "link": "https://www.google.com/maps/dir/?api=1&origin=Rotterdam+Centraal&destination=Rotterdam+Blaak&waypoints=Depot+Boijmans+Van+Beuningen%7CErasmusbrug%7CMarkthal+Rotterdam&travelmode=walking",
+        "pins": [
+          [
+            "로테르담 중앙역",
+            "Rotterdam Centraal Netherlands",
+            110,
+            258
+          ],
+          [
+            "Santa Claus",
+            "Santa Claus Eendrachtsplein Rotterdam Netherlands",
+            222,
+            275
+          ],
+          [
+            "Rodin · 걷는 남자",
+            "L Homme qui marche Westersingel Rotterdam Netherlands",
+            274,
+            358
+          ],
+          [
+            "Picasso · Sylvette",
+            "Sylvette sculpture Westersingel Rotterdam Netherlands",
+            285,
+            441
+          ],
+          [
+            "데포 보이만스",
+            "Museumpark 24 Rotterdam Netherlands",
+            465,
+            515
+          ],
+          [
+            "Witte de Withstraat",
+            "Witte de Withstraat Rotterdam Netherlands",
+            555,
+            442
+          ],
+          [
+            "에라스무스 다리",
+            "Erasmusbrug Rotterdam Netherlands",
+            643,
+            603
+          ],
+          [
+            "파괴된 도시",
+            "De Verwoeste Stad Plein 1940 Rotterdam Netherlands",
+            655,
+            360
+          ],
+          [
+            "Cascade",
+            "Cascade sculpture Churchillplein Rotterdam Netherlands",
+            703,
+            350
+          ],
+          [
+            "에라스무스 동상",
+            "Grotekerkplein 5 Rotterdam Netherlands",
+            717,
+            418
+          ],
+          [
+            "마르크트할",
+            "Markthal Rotterdam Netherlands",
+            728,
+            492
+          ],
+          [
+            "큐브하우스",
+            "Cube Houses Rotterdam Netherlands",
+            760,
+            545
+          ],
+          [
+            "아우더하번",
+            "Oude Haven Rotterdam Netherlands",
+            787,
+            571
+          ],
+          [
+            "Rotterdam Blaak",
+            "Rotterdam Blaak station Netherlands",
+            794,
+            615
+          ]
+        ]
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "short": "01.03",
+      "dow": "SUN",
+      "ko": "일요일",
+      "title": "다음 숙소로 옮기는 날",
+      "english": "A gentler pace",
+      "subtitle": "체크아웃 후 브뢰컬런으로. 짐을 맡기고 무리 없이 이동해요.",
+      "city": "브뢰컬런",
+      "theme": "hotel",
+      "tag": "TRANSFER",
+      "stay": "Van der Valk Hotel Breukelen",
+      "transit": [
+        {
+          "a": "DoubleTree by Hilton",
+          "b": "Amsterdam Centraal",
+          "mode": "도보",
+          "duration": "약 5~7분",
+          "detail": "체크아웃 11:00 전후.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Oosterdoksstraat+4+Amsterdam&destination=Amsterdam+Centraal&travelmode=walking"
+        },
+        {
+          "a": "Amsterdam Centraal",
+          "b": "Breukelen역",
+          "mode": "NS 기차",
+          "duration": "약 25~30분",
+          "detail": "직행/환승 여부는 출발 전 NS 앱으로 확인.",
+          "url": "https://www.ns.nl/en/journeyplanner/"
+        },
+        {
+          "a": "Breukelen역",
+          "b": "Van der Valk Hotel Breukelen",
+          "mode": "도보",
+          "duration": "약 280m · 4분",
+          "detail": "Stationsweg 91. 체크인 15:00 전 도착 시 짐 보관 문의.",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Station+Breukelen&destination=Van+der+Valk+Hotel+Breukelen&travelmode=walking"
+        }
+      ],
+      "warning": "1월 4~7일은 자유 일정으로 남겨두었어요.",
+      "hotel": "반데르발크 호텔 · 새 숙소",
+      "routeinfo": "더블트리 → Amsterdam Centraal → Breukelen → 새 호텔",
+      "mood": "체크아웃 · 기차 이동",
+      "spots": [
+        {
+          "날짜": "2027-01-03",
+          "순서": "1",
+          "장소명": "DoubleTree by Hilton Amsterdam Centraal Station 체크아웃",
+          "Google지도용주소": "DoubleTree by Hilton Amsterdam Centraal Station, Oosterdoksstraat 4, Amsterdam, Netherlands",
+          "유형": "숙소",
+          "추천시간": "11:00까지",
+          "방문팁": "체크아웃; 짐 확인",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=DoubleTree%20by%20Hilton%20Amsterdam%20Centraal%20Station%2C%20Oosterdoksstraat%204%2C%20Amsterdam%2C%20Netherlands",
+          "detail": "체크아웃; 짐 확인",
+          "time": "11:00까지",
+          "status": "일정",
+          "official": "",
+          "kind": "숙소",
+          "optional": false,
+          "uid": "2027-01-03-1"
+        },
+        {
+          "날짜": "2027-01-03",
+          "순서": "2",
+          "장소명": "Amsterdam Centraal (브뢰컬런행)",
+          "Google지도용주소": "Amsterdam Centraal Station, Stationsplein, Amsterdam, Netherlands",
+          "유형": "교통",
+          "추천시간": "13:00 전후",
+          "방문팁": "Breukelen행 기차, 직행/환승 여부 NS 앱 확인",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Amsterdam%20Centraal%20Station%2C%20Stationsplein%2C%20Amsterdam%2C%20Netherlands",
+          "detail": "Breukelen행 기차, 직행/환승 여부 NS 앱 확인",
+          "time": "13:00 전후",
+          "status": "일정",
+          "official": "",
+          "kind": "교통",
+          "optional": false,
+          "uid": "2027-01-03-2"
+        },
+        {
+          "날짜": "2027-01-03",
+          "순서": "3",
+          "장소명": "Breukelen 역",
+          "Google지도용주소": "Breukelen Station, Breukelen, Netherlands",
+          "유형": "교통",
+          "추천시간": "14:00 전후",
+          "방문팁": "호텔까지 도보 약 280m",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Breukelen%20Station%2C%20Breukelen%2C%20Netherlands",
+          "detail": "호텔까지 도보 약 280m",
+          "time": "14:00 전후",
+          "status": "일정",
+          "official": "",
+          "kind": "교통",
+          "optional": false,
+          "uid": "2027-01-03-3"
+        },
+        {
+          "날짜": "2027-01-03",
+          "순서": "4",
+          "장소명": "Van der Valk Hotel Breukelen 체크인",
+          "Google지도용주소": "Van der Valk Hotel Breukelen, Stationsweg 91, Breukelen, Netherlands",
+          "유형": "숙소",
+          "추천시간": "15:00부터",
+          "방문팁": "다음 숙소 체크인",
+          "구글지도열기": "https://www.google.com/maps/search/?api=1&query=Van%20der%20Valk%20Hotel%20Breukelen%2C%20Stationsweg%2091%2C%20Breukelen%2C%20Netherlands",
+          "detail": "Breukelen역에서 약 280m, 도보 4분. 일반 체크인 15:00부터.",
+          "time": "15:00 이후",
+          "status": "호텔",
+          "official": "",
+          "kind": "숙소",
+          "optional": false,
+          "uid": "2027-01-03-4"
+        }
+      ],
+      "illustratedMap": {
+        "img": "assets/day-06-breukelen.svg",
+        "summary": "더블트리 체크아웃 → Amsterdam Centraal → Breukelen역 → Van der Valk 체크인",
+        "link": "https://www.google.com/maps/dir/?api=1&origin=Amsterdam+Centraal&destination=Breukelen+Railway+Station&travelmode=transit",
+        "pins": [
+          [
+            "더블트리 호텔",
+            "Oosterdoksstraat 4 Amsterdam Netherlands",
+            150,
+            375
+          ],
+          [
+            "Amsterdam Centraal",
+            "Amsterdam Centraal Netherlands",
+            378,
+            367
+          ],
+          [
+            "Breukelen 역",
+            "Breukelen Station Netherlands",
+            748,
+            374
+          ],
+          [
+            "Van der Valk 호텔",
+            "Stationsweg 91 Breukelen Netherlands",
+            982,
+            464
+          ]
+        ]
+      }
+    }
+  ],
+  "shopping": [
+    {
+      "id": "tony",
+      "city": "암스테르담",
+      "name": "토니스 캐러멜 씨솔트",
+      "label": "Tony’s Chocolonely · 180 g",
+      "category": "마트·간식",
+      "place": "Albert Heijn",
+      "map": "Albert Heijn Prins Hendrikkade 20 Amsterdam",
+      "tip": "주황 포장은 캐러멜과 바다 소금 맛. 영상에서는 여러 맛을 함께 소개해요.",
+      "price": 4.69,
+      "range": "€4.69 · AH 캐러멜 씨솔트",
+      "priceLink": "https://www.ah.nl/producten/product/wi213928/tony-s-chocolonely-melk-karamel-zeezout",
+      "source": "youtube",
+      "sec": 19,
+      "photo": "assets/products/tony.webp",
+      "focus": "52% 51%",
+      "extra": [
+        "토니스 매장",
+        "Tony’s Chocolonely Super Store Amsterdam"
+      ],
+      "tags": "토니스 초콜릿 Tony’s Super Store · Albert Heijn Tony’s Chocolonely · 180 g",
+      "note": "",
+      "display": "€4.69"
+    },
+    {
+      "id": "truffle",
+      "city": "암스테르담",
+      "name": "트러플 마요네즈",
+      "label": "Jean Bâton · Black Truffle",
+      "category": "마트·간식",
+      "place": "Albert Heijn",
+      "map": "Albert Heijn Prins Hendrikkade 20 Amsterdam",
+      "tip": "검은 라벨의 작은 병. 가격은 135ml 기준이에요. 감자튀김이나 샌드위치와 잘 어울려요.",
+      "price": 2.79,
+      "range": "€2.79 · AH 135 ml",
+      "priceLink": "https://www.ah.nl/producten/product/wi216495/jean-baton-mayonnaise-black-truffle",
+      "source": "youtube",
+      "sec": 136,
+      "photo": "assets/products/truffle.webp",
+      "focus": "47% 63%",
+      "extra": null,
+      "tags": "장 바통 트러플 마요네즈 Albert Heijn · Jumbo Jean Bâton · Black Truffle",
+      "note": "",
+      "display": "€2.79"
+    },
+    {
+      "id": "ahwaffle",
+      "city": "암스테르담",
+      "name": "AH 스트룹와플",
+      "label": "AH Roomboter Stroopwafels",
+      "category": "마트·간식",
+      "place": "Albert Heijn",
+      "map": "Albert Heijn Prins Hendrikkade 20 Amsterdam",
+      "tip": "영상처럼 분홍색 봉지에 담겼어요. 가격은 AH 버터 캐러멜 10개입 기준이에요.",
+      "price": 2.49,
+      "range": "€2.49 · AH 10개입 예시",
+      "priceLink": "https://www.ah.nl/producten/product/wi1030/roomboter-karamel-stroopwafels",
+      "source": "youtube",
+      "sec": 182,
+      "photo": "assets/products/ahwaffle.webp",
+      "focus": "46% 64%",
+      "extra": null,
+      "tags": "AH 스트룹와플 Albert Heijn Albert Heijn · Stroopwafels",
+      "note": "포장 예시",
+      "display": "€2.49"
+    },
+    {
+      "id": "lemon",
+      "city": "암스테르담",
+      "name": "레몬 쿠키",
+      "label": "Van Strien Lemon Cookie",
+      "category": "마트·간식",
+      "place": "슈퍼마켓",
+      "map": "Van Strien Lemon Cookie Amsterdam",
+      "tip": "노란 테두리의 진분홍 상자. Jumbo 온라인은 판매가 종료되어 지점 확인이 필요해요.",
+      "price": null,
+      "range": "매장 재고 확인",
+      "priceLink": "",
+      "source": "youtube",
+      "sec": 217,
+      "photo": "assets/products/lemon.webp",
+      "focus": "37% 60%",
+      "extra": null,
+      "tags": "반 스트린 레몬 쿠키 슈퍼마켓 · 취급 여부 확인 Van Strien · Lemon Cookie",
+      "note": "",
+      "display": "가격 미확인"
+    },
+    {
+      "id": "peanut",
+      "city": "암스테르담",
+      "name": "크런치 땅콩버터",
+      "label": "100% Pindakaas met stukjes",
+      "category": "마트·간식",
+      "place": "Albert Heijn",
+      "map": "Albert Heijn Prins Hendrikkade 20 Amsterdam",
+      "tip": "땅콩 조각이 든 제품. 영상에는 마트 자체 브랜드 두 병이 나와요. 사진과 가격은 AH Terra 350g 기준이에요.",
+      "price": 2.79,
+      "range": "€2.79 · AH 350 g 예시",
+      "priceLink": "https://www.ah.nl/producten/product/wi564841/ah-terra-100-pindakaas-met-stukjes-pinda",
+      "source": "youtube",
+      "sec": 257,
+      "photo": "assets/products/peanut.webp",
+      "focus": "49% 60%",
+      "extra": null,
+      "tags": "100% 크런치 땅콩버터 슈퍼마켓 자체 브랜드 100% pindakaas met stukjes",
+      "note": "유사품",
+      "display": "€2.79"
+    },
+    {
+      "id": "cheese-am",
+      "city": "암스테르담",
+      "name": "네덜란드 치즈",
+      "label": "Kaas · Truffelkaas",
+      "category": "마트·간식",
+      "place": "치즈 전문점",
+      "map": "Old Amsterdam Cheese Store Amsterdam",
+      "tip": "영상은 시식을 권하고 품종은 밝히지 않았어요. 사진은 트러플 치즈 예시예요.",
+      "price": null,
+      "range": "가격 미확인",
+      "priceLink": "",
+      "source": "youtube",
+      "sec": 296,
+      "photo": "assets/products/cheese-am.webp",
+      "focus": "48% 58%",
+      "extra": null,
+      "tags": "시식 후 고르는 네덜란드 치즈 암스테르담 치즈 전문점 Kaas · Old Amsterdam",
+      "note": "유사품",
+      "display": "가격 미확인"
+    },
+    {
+      "id": "miffy-doll",
+      "city": "암스테르담",
+      "name": "미피 테디 인형",
+      "label": "Nijntje knuffel · 30 cm",
+      "category": "미피·아동",
+      "place": "HEMA",
+      "map": "HEMA Amsterdam Nieuwendijk",
+      "tip": "폭신한 흰색 인형. 영상 속 인형의 크기는 확인되지 않아 30cm 모델을 실었어요.",
+      "price": 16.49,
+      "range": "€16.49 · HEMA 30 cm 예시",
+      "priceLink": "https://www.hema.nl/speelgoed-hobby/knuffels/nijntje-knuffel-30cm-60410048.html",
+      "source": "youtube",
+      "sec": 386,
+      "photo": "assets/products/miffy-doll.webp",
+      "focus": "39% 55%",
+      "extra": null,
+      "tags": "미피 흰색 인형 HEMA · 미피 코너 Nijntje · knuffel",
+      "note": "크기 예시",
+      "display": "€16.49"
+    },
+    {
+      "id": "miffy-winter",
+      "city": "암스테르담",
+      "name": "미피 모자와 신발",
+      "label": "Nijntje muts en slofjes",
+      "category": "미피·아동",
+      "place": "HEMA",
+      "map": "HEMA Amsterdam Nieuwendijk",
+      "tip": "영상은 같은 패턴의 방한 세트예요. 사진은 따로 판매되는 HEMA 모자와 아기 신발이에요.",
+      "price": null,
+      "range": "가격 미확인",
+      "priceLink": "",
+      "source": "youtube",
+      "sec": 397,
+      "photo": "assets/products/miffy-winter.webp",
+      "focus": "57% 72%",
+      "extra": null,
+      "tags": "미피 모자와 아기 신발 세트 HEMA · 아기 방한용품 Nijntje · muts en slofjes",
+      "note": "유사품",
+      "second": "assets/products/boot.webp",
+      "display": "가격 미확인"
+    },
+    {
+      "id": "miffy-poncho",
+      "city": "암스테르담",
+      "name": "미피 판초",
+      "label": "Nijntje peuter poncho",
+      "category": "미피·아동",
+      "place": "HEMA",
+      "map": "HEMA Amsterdam Nieuwendijk",
+      "tip": "밝은색 바탕에 미피가 반복되는 후드 판초. 사진은 유아용이라 사이즈와 무늬가 다를 수 있어요.",
+      "price": null,
+      "range": "가격 미확인",
+      "priceLink": "",
+      "source": "youtube",
+      "sec": 410,
+      "photo": "assets/products/miffy-poncho.webp",
+      "focus": "33% 55%",
+      "extra": null,
+      "tags": "미피 아기 판초 HEMA · 아기 의류 Nijntje · poncho",
+      "note": "유사품",
+      "display": "가격 미확인"
+    },
+    {
+      "id": "tulips",
+      "city": "암스테르담",
+      "name": "튤립 아동 티셔츠",
+      "label": "Netherlands T-shirt",
+      "category": "미피·아동",
+      "place": "기념품점",
+      "map": "souvenir T-shirts Amsterdam",
+      "tip": "영상에서는 초록색 아동용을 구입했어요. 사진은 비슷한 그래픽의 다른 색상으로 아동용 사이즈는 미확인이에요.",
+      "price": null,
+      "range": "가격 미확인",
+      "priceLink": "",
+      "source": "youtube",
+      "sec": 427,
+      "photo": "assets/products/tulips.webp",
+      "focus": "43% 60%",
+      "extra": null,
+      "tags": "튤립 아동 티셔츠 암스테르담 티셔츠 가게 · 상호 미공개 Netherlands · T-shirt",
+      "note": "유사품",
+      "display": "가격 미확인"
+    },
+    {
+      "id": "ams-hood",
+      "city": "암스테르담",
+      "name": "암스테르담 후디",
+      "label": "Stüssy Amsterdam Hoodie",
+      "category": "패션·생활",
+      "place": "Stüssy",
+      "map": "Stussy Amsterdam Zeedijk 22",
+      "tip": "등에 지명이 적힌 회색 기모 후디. 영상에서는 M 사이즈를 골랐어요.",
+      "price": null,
+      "range": "가격 미확인",
+      "priceLink": "",
+      "source": "youtube",
+      "sec": 469,
+      "photo": "assets/products/ams-hood.webp",
+      "focus": "42% 58%",
+      "extra": null,
+      "tags": "스투시 암스테르담 후디 Stüssy Amsterdam Stüssy Amsterdam · Hoodie",
+      "note": "",
+      "display": "가격 미확인"
+    },
+    {
+      "id": "ams-zip",
+      "city": "암스테르담",
+      "name": "암스테르담 집업",
+      "label": "Stüssy Amsterdam Zip-up",
+      "category": "패션·생활",
+      "place": "Stüssy",
+      "map": "Stussy Amsterdam Zeedijk 22",
+      "tip": "영상은 등판에 Amsterdam이 적힌 검정 집업이에요. 사진은 앞면이 비슷한 기본형으로 등판이 달라요.",
+      "price": null,
+      "range": "가격 미확인",
+      "priceLink": "",
+      "source": "youtube",
+      "sec": 488,
+      "photo": "assets/products/ams-zip.webp",
+      "focus": "65% 48%",
+      "extra": null,
+      "tags": "스투시 암스테르담 집업 Stüssy Amsterdam Stüssy Amsterdam · Zip-up",
+      "note": "유사품",
+      "display": "가격 미확인"
+    },
+    {
+      "id": "springbank",
+      "city": "암스테르담",
+      "name": "스프링뱅크 10년",
+      "label": "Springbank 10 Years Old",
+      "category": "마트·간식",
+      "place": "주류 전문점",
+      "map": "whisky specialist Amsterdam",
+      "tip": "영상에서 구매한 건 10년산이에요. 매장 이름은 공개되지 않았어요.",
+      "price": null,
+      "range": "가격 미확인",
+      "priceLink": "",
+      "source": "youtube",
+      "sec": 507,
+      "photo": "assets/products/springbank.webp",
+      "focus": "44% 50%",
+      "extra": null,
+      "tags": "스프링뱅크 10년 주류 전문점 · 상호 미공개 Springbank · 10 Years Old",
+      "note": "",
+      "display": "가격 미확인"
+    },
+    {
+      "id": "matisse",
+      "city": "암스테르담",
+      "name": "셰 마티스 도록",
+      "place": "H’ART",
+      "price": 39.95,
+      "range": "€39.95",
+      "category": "미술관",
+      "tip": "12월 30일 전시 관람 후 숍에서 언어와 재고를 확인해요.",
+      "map": "HART Museum Amstel 51 Amsterdam",
+      "tags": "Chez Matisse 전시 도록 H’ART Museum Shop ",
+      "label": "Chez Matisse · H’ART",
+      "note": "",
+      "photo": "assets/products/matisse.webp",
+      "priceLink": "https://dutchmuseumgiftshop.nl/store/hartmuseum/product/chez-matisse/?clang=en",
+      "display": "€39.95"
+    },
+    {
+      "id": "vg",
+      "city": "암스테르담",
+      "name": "반 고흐 노트·엽서·가방",
+      "place": "Van Gogh Museum",
+      "price": 15,
+      "range": "€4~30 예상",
+      "category": "미술관",
+      "tip": "사진은 해바라기 노트 예시. 제시한 범위는 엽서부터 가방까지 포함해요. 예산에는 €15를 반영해요.",
+      "map": "Van Gogh Museum Amsterdam",
+      "tags": "반 고흐 노트·엽서·에코백 Van Gogh Museum Shop ",
+      "label": "Van Gogh · Sunflowers",
+      "note": "디자인 예시",
+      "photo": "assets/products/vg.webp",
+      "display": "€4~30"
+    },
+    {
+      "id": "rijks",
+      "city": "암스테르담",
+      "name": "야경 머그컵",
+      "place": "Rijksmuseum",
+      "price": 9.95,
+      "range": "€9.95 참고",
+      "category": "미술관",
+      "tip": "렘브란트의 〈야경〉이 인쇄된 머그컵. 이동할 때 깨지지 않게 포장을 요청해요.",
+      "map": "Rijksmuseum Amsterdam",
+      "tags": "렘브란트 머그컵 Rijksmuseum Shop ",
+      "label": "De Nachtwacht · Mok",
+      "note": "",
+      "photo": "assets/products/rijks.webp",
+      "display": "€9.95"
+    },
+    {
+      "id": "dille",
+      "city": "암스테르담",
+      "name": "체크 키친타월",
+      "place": "Dille & Kamille",
+      "price": 4.95,
+      "range": "€4.95 참고",
+      "category": "패션·생활",
+      "tip": "가볍게 접어 선물하기 좋은 키친타월. 사진은 다른 판매처의 파란 체크무늬 예시예요.",
+      "map": "Dille and Kamille Amsterdam",
+      "tags": "Dille & Kamille 키친타월 Dille & Kamille ",
+      "label": "Theedoek",
+      "note": "유사품",
+      "photo": "assets/products/dille.webp",
+      "display": "€4.95"
+    },
+    {
+      "id": "hema",
+      "city": "암스테르담",
+      "name": "HEMA 스트룹와플",
+      "place": "HEMA",
+      "price": 2.99,
+      "range": "€2.99 참고",
+      "category": "마트·간식",
+      "tip": "분홍색 도트 포장과 HEMA 로고를 확인하세요.",
+      "map": "HEMA Amsterdam Centraal",
+      "tags": "HEMA 스트룹와플 HEMA ",
+      "label": "HEMA Stroopwafels · 400 g",
+      "note": "",
+      "photo": "assets/products/hema.webp",
+      "display": "€2.99"
+    },
+    {
+      "id": "rituals",
+      "city": "암스테르담",
+      "name": "사쿠라 선물 세트 S",
+      "place": "Rituals",
+      "price": 25.9,
+      "range": "€25.90 참고",
+      "category": "패션·생활",
+      "tip": "시즌마다 상자 디자인과 구성이 달라요.",
+      "map": "Rituals Amsterdam",
+      "tags": "Rituals Sakura 선물세트 S Rituals ",
+      "label": "The Ritual of Sakura · Small",
+      "note": "포장 예시",
+      "photo": "assets/products/rituals.webp",
+      "display": "€25.90"
+    },
+    {
+      "id": "mg",
+      "city": "암스테르담",
+      "name": "마그네슘",
+      "place": "Holland & Barrett",
+      "price": 24.99,
+      "range": "€24.99 참고",
+      "category": "영양제",
+      "tip": "사진은 제품군 예시예요. 1회분 기준 마그네슘 함량을 비교하세요.",
+      "map": "Holland and Barrett Nieuwendijk 106 Amsterdam",
+      "tags": "마그네슘(글리시네이트 등) Holland & Barrett ",
+      "label": "Magnesium bisglycinaat",
+      "note": "규격 예시",
+      "photo": "assets/products/mg.webp",
+      "priceLink": "https://www.hollandandbarrett.nl/shop/product/holland-barrett-expert-magnesium-bisglycinaat-150mg-60062514",
+      "display": "€24.99"
+    },
+    {
+      "id": "omega",
+      "city": "암스테르담",
+      "name": "오메가3 피쉬오일",
+      "place": "Holland & Barrett",
+      "price": 32.99,
+      "range": "€32.99 참고",
+      "category": "영양제",
+      "tip": "어유 총량과 EPA·DHA 함량을 구분해요. 행사 가격과 수량을 확인하세요.",
+      "map": "Holland and Barrett Nieuwendijk 106 Amsterdam",
+      "tags": "오메가3 피쉬오일 Holland & Barrett ",
+      "label": "Omega 3 · Visolie",
+      "note": "규격 예시",
+      "photo": "assets/products/omega.webp",
+      "priceLink": "https://www.hollandandbarrett.nl/shop/product/holland-barrett-omega-3-1000mg-60062602",
+      "display": "€32.99"
+    },
+    {
+      "id": "d3",
+      "city": "암스테르담",
+      "name": "비타민 D3",
+      "place": "Etos · Kruidvat",
+      "price": 8,
+      "range": "약 €5~15 예상",
+      "category": "영양제",
+      "tip": "사진은 Etos 제품 예시. 기존에 먹는 제품과 성분이 겹치는지 확인하세요.",
+      "map": "Etos Stationsplein Amsterdam",
+      "tags": "비타민 D3 Etos / Kruidvat ",
+      "label": "Vitamine D3",
+      "note": "규격 예시",
+      "photo": "assets/products/d3.webp",
+      "priceLink": "https://www.etos.nl/producten/etos-vitamine-d3-25%C2%B5g-1000-ie-hooggedoseerd-kauwtabletten-300-stuks-120207655.html",
+      "display": "약 €5~15"
+    },
+    {
+      "id": "susan",
+      "city": "로테르담",
+      "name": "수잔 베일 쇼핑백 M",
+      "place": "Susan Bijl",
+      "price": 34.9,
+      "range": "€34.90 참고",
+      "category": "패션·생활",
+      "tip": "크기와 배색을 확인하세요. 로테르담 일정 중 매장에 가려면 야외 조각 관람 시간을 조금 줄여요.",
+      "map": "Susan Bijl Nieuwe Binnenweg 94 Rotterdam",
+      "tags": "Susan Bijl 쇼핑백 Medium Susan Bijl flagship ",
+      "label": "The New Shoppingbag · M",
+      "note": "색상 예시",
+      "photo": "assets/products/susan.webp",
+      "display": "€34.90"
+    },
+    {
+      "id": "depotsketch",
+      "city": "로테르담",
+      "name": "데포 스케치북",
+      "place": "Depot Store",
+      "price": 15,
+      "range": "€15 참고",
+      "category": "미술관",
+      "tip": "로테르담 데포 숍에서 볼 수 있는 파란색 스케치북.",
+      "map": "Depot Boijmans Museumpark 24 Rotterdam",
+      "tags": "데포 스케치북 Depot Store ",
+      "label": "Schetsboek Depot Blauw",
+      "note": "",
+      "photo": "assets/products/depotsketch.webp",
+      "display": "€15"
+    },
+    {
+      "id": "depotbag",
+      "city": "로테르담",
+      "name": "데포 접이식 가방",
+      "place": "Depot Store",
+      "price": 15,
+      "range": "€15 참고",
+      "category": "미술관",
+      "tip": "회색 바탕의 로고 가방. 접었을 때 부피가 작아요.",
+      "map": "Depot Boijmans Museumpark 24 Rotterdam",
+      "tags": "데포 폴더블백 Depot Store ",
+      "label": "Vouwtas Depot",
+      "note": "",
+      "photo": "assets/products/depotbag.webp",
+      "display": "€15"
+    },
+    {
+      "id": "markthal",
+      "city": "로테르담",
+      "name": "마르크트할 간식",
+      "place": "Markthal",
+      "price": 6,
+      "range": "약 €4~8 예상",
+      "category": "마트·간식",
+      "tip": "포퍼르처스 사진은 간식 예시예요. 스트룹와플과 치즈, 향신료도 비교해 보세요.",
+      "map": "Markthal Rotterdam",
+      "tags": "실내시장 간식 Markthal ",
+      "label": "Markthal · Poffertjes",
+      "note": "메뉴 예시",
+      "photo": "assets/products/markthal.webp",
+      "display": "약 €4~8"
+    },
+    {
+      "id": "cheese",
+      "city": "잔세스칸스",
+      "name": "미니 고다 치즈",
+      "place": "Catharina Hoeve",
+      "price": 12,
+      "range": "약 €10~15 예상",
+      "category": "마트·간식",
+      "tip": "치즈 농장에서 맛을 비교하고 한국 반입 시 검역 요건을 확인하세요.",
+      "map": "Catharina Hoeve Cheese Farm Zaanse Schans",
+      "tags": "고다치즈 소형 Catharina Hoeve Cheese Farm ",
+      "label": "Baby Gouda",
+      "note": "포장 예시",
+      "photo": "assets/products/cheese.webp",
+      "display": "약 €10~15"
+    },
+    {
+      "id": "clogs",
+      "city": "잔세스칸스",
+      "name": "나막신 열쇠고리",
+      "place": "Wooden Shoe Workshop",
+      "price": 7,
+      "range": "약 €3~10 예상",
+      "category": "패션·생활",
+      "tip": "미니 나막신과 열쇠고리. 1월 1일 현장 영업을 확인하세요.",
+      "map": "Wooden Shoe Workshop Zaanse Schans",
+      "tags": "미니 나막신·열쇠고리 Wooden Shoe Workshop ",
+      "label": "Klompjes · Sleutelhanger",
+      "note": "디자인 예시",
+      "photo": "assets/products/clogs.webp",
+      "display": "약 €3~10"
+    },
+    {
+      "id": "waffle",
+      "city": "잔세스칸스",
+      "name": "수제 스트룹와플",
+      "place": "잔세스칸스",
+      "price": 6,
+      "range": "약 €4~8 예상",
+      "category": "마트·간식",
+      "tip": "따뜻한 와플을 바로 맛보는 선택지예요. 신정에는 상점이 쉴 수 있어요.",
+      "map": "Zaanse Schans Zaandam",
+      "tags": "수제 스트룹와플 풍차마을 상점 ",
+      "label": "Verse stroopwafel",
+      "note": "메뉴 예시",
+      "photo": "assets/products/waffle.webp",
+      "display": "약 €4~8"
+    }
+  ],
+  "checklist": [
+    {
+      "title": "반 고흐 미술관",
+      "detail": "12월 31일 13:15 예약 확정",
+      "key": "vg",
+      "done": true,
+      "url": "https://www.vangoghmuseum.nl/en/visit/tickets-and-ticket-prices"
+    },
+    {
+      "title": "국립미술관 입장 시작시간",
+      "detail": "12월 30일 10:00 예정, 티켓 확인 필요",
+      "key": "rijks",
+      "done": false,
+      "url": "https://www.rijksmuseum.nl/en/visit"
+    },
+    {
+      "title": "마티스 특별전",
+      "detail": "12월 30일 14:00 예정, 학생 할인 인정 여부 확인",
+      "key": "matisse",
+      "done": false,
+      "url": "https://www.hartmuseum.nl/en/exhibitions/chez-matisse/"
+    },
+    {
+      "title": "로테르담 데포",
+      "detail": "1월 2일 11:30 관람 예정, 시간 지정 예약 권장",
+      "key": "depot",
+      "done": false,
+      "url": "https://www.boijmans.nl/en/visit/opening-hours-and-tickets"
+    },
+    {
+      "title": "신년 열차 시간표",
+      "detail": "12/31 밤 및 1/1 기차 운행 시간 확인",
+      "key": "train",
+      "done": false,
+      "url": "https://www.ns.nl/en/journeyplanner/"
+    },
+    {
+      "title": "야간 보행 준비",
+      "detail": "카운트다운 왕복 도보 약 7~8km. 방풍·방수와 보조 배터리 준비",
+      "key": "winter",
+      "done": false,
+      "url": "https://www.amsterdam.nl/english/en/new-years-eve-amsterdam"
+    },
+    {
+      "title": "영양제 구매 전 성분표",
+      "detail": "함량·기존 제품 중복·한국 반입 규정 확인",
+      "key": "supplement",
+      "done": false,
+      "url": ""
+    }
+  ],
+  "updated": "2026-12-28",
+  "mapcsv": "https://drive.google.com/file/d/1glUBddGXKdAwS3PHWDHSTCR_Eo-KSMLb/view?usp=drivesdk",
+  "videoSource": {
+    "url": "https://www.youtube.com/watch?v=yGBF4jnRaFc",
+    "author": "유소식",
+    "published": "2025-03-13",
+    "chapters": 9
+  },
+  "sources": {
+    "tony": "https://www.kazidomi.com/en/catalogue/produits/tony-s-chocolonely-40384-milk-caramel-seasalt",
+    "truffle": "https://sydneyfrances.com/Jean-Baton-Mayonnaise-Black-Truffle-135ml/270300",
+    "ahwaffle": "https://www.dutchsupermarket.com/en/ah-huismerk-syrup-waffles-with-syrup-cream-butter.html",
+    "lemon": "https://www.oschaetzchen.com/en/p/van-strien-lemon-cookie-butterkekse-mit-zitrone-120g/271332",
+    "peanut": "https://www.ah.nl/producten/product/wi503358/ah-100-pindakaas-met-stukjes",
+    "cheese-am": "https://www.goudsekaasshop.nl/truffelkaas-extra-kwaliteit-500-gram.html",
+    "miffy-doll": "https://www.hema.nl/speelgoed-hobby/knuffels/nijntje-knuffel-30cm-60410048.html",
+    "miffy-winter": "https://www.hema.nl/baby/babykleding?start=120&sz=24",
+    "miffy-poncho": "https://www.hema.nl/baby/babykleding/regenkleding/nijntje-peuter-poncho--creme-33270015CREAM.html",
+    "tulips": "https://www.wituka.com/cdn/shop/files/netherlands_1.jpg?v=1731584557&width=1946",
+    "ams-hood": "https://aplug.pl/collections/stussy",
+    "ams-zip": "https://stockx.com/stussy-basic-stussy-zip-hoodie-black",
+    "springbank": "https://whiskyauctioneer.com/lot/8127685/springbank-10-year-old",
+    "matisse": "https://dutchmuseumgiftshop.nl/store/hartmuseum/product/chez-matisse/?clang=en",
+    "vg": "https://www.museum-webshop.com/es/cuaderno-de-tapa-blanda-girasoles-1888-van-gogh.html",
+    "rijks": "https://www.rijksmuseumshop.nl/en/mug-the-nightwatch",
+    "dille": "https://vantienen.nl/producten/6041",
+    "hema": "https://www.hema.com/nl-be/koken-tafelen/snoep-koek-chocolade/koekjes/stroopwafels-400g-10860090.html",
+    "rituals": "https://www.vivantis.ro/cosmetice/rituals-set-cadou-the-ritual-of-sakura-small.html",
+    "mg": "https://www.hollandandbarrett.nl/shop/product/holland-barrett-expert-magnesium-bisglycinaat-150mg-60062514",
+    "omega": "https://www.hollandandbarrett.nl/shop/product/holland-barrett-omega-3-1000mg-60062602",
+    "d3": "https://www.etos.nl/producten/etos-vitamine-d3-25%C2%B5g-1000-ie-hooggedoseerd-kauwtabletten-300-stuks-120207655.html",
+    "susan": "https://www.scope.ne.jp/item/su2",
+    "depotsketch": "https://shop.boijmans.nl/cdn/shop/files/notebook-recht1.jpg?v=1765281143&width=1445",
+    "depotbag": "https://shop.boijmans.nl/cdn/shop/files/thumbnail_thumbnail_CU.DR.374-LOQI-depot-boijmans-van-beuningen-logo-bag-large-front.jpg?v=1752043980&width=940",
+    "markthal": "https://www.dominos.nl/menu-dessert/poffertjes-SPOFF",
+    "cheese": "https://www.hakarmel.cz/holandske-baby-goudy/",
+    "clogs": "https://www.bol.com/nl/nl/p/sleutelhanger-klomp-dubbel-holland-geel-4-cm-souvenir/9300000012300904/",
+    "waffle": "https://www.gettyimages.com/",
+    "boot": "https://www.hema.nl/baby/babykleding/slofjes/nijntje-newborn-slofjes-wit-33270480WHITE.html",
+    "cover": "https://www.mittelthurgau.ch/reise/winter-magie-aus-licht-und-eis-eolud2",
+    "bridge": "https://www.sncf-connect.com/article/ou-sembrasser-amsterdam-70083",
+    "street": "https://de9straatjes.nl/nl/winkel/diptyque-amsterdam/111579345303656487",
+    "fireworks": "https://www.rodi.nl/amsterdam-nieuw-west/nieuws/374025/amsterdam-luidt-het-nieuwe-jaar-precies-om-00-00-uur-in-met-e",
+    "hotel": "https://www.holidaycheck.de/hi/doubletree-by-hilton-amsterdam-centraal-station/8a65ed71-2c3d-343d-9d39-9e8c0211c938",
+    "canal2": "https://franganillo.es/paises-bajos"
+  },
+  "images": {
+    "cover": "assets/route/cover.webp",
+    "bridge": "assets/route/bridge.webp",
+    "street": "assets/route/street.webp",
+    "hotel": "assets/route/hotel.webp",
+    "fireworks": "assets/route/fireworks.webp",
+    "canal2": "assets/route/canal2.webp"
+  },
+  "packing": [
+    [
+      "방한·비 대비",
+      [
+        [
+          "hot",
+          "핫팩",
+          "카운트다운과 풍차마을에서 쓸 여분까지"
+        ],
+        [
+          "umbrella",
+          "휴대용 우산",
+          "가벼운 접이식 우산과 방수 커버"
+        ],
+        [
+          "coat",
+          "후드 달린 방풍·방수 외투",
+          ""
+        ],
+        [
+          "layers",
+          "발열 내의와 중간에 입을 니트",
+          ""
+        ],
+        [
+          "gloves",
+          "터치 장갑",
+          ""
+        ],
+        [
+          "scarf",
+          "목도리 또는 넥워머",
+          ""
+        ],
+        [
+          "hat",
+          "귀를 덮는 모자",
+          ""
+        ],
+        [
+          "shoes",
+          "편한 방수 운동화",
+          "12월 31일 밤 왕복 도보용"
+        ],
+        [
+          "socks",
+          "두꺼운 양말과 여분 양말",
+          "하루치 여분은 외출 가방에 넣기"
+        ]
+      ]
+    ],
+    [
+      "여권·예약·결제",
+      [
+        [
+          "passport",
+          "여권과 사본",
+          ""
+        ],
+        [
+          "air",
+          "항공권과 두 호텔의 예약 확인서",
+          "휴대폰에 오프라인으로 저장"
+        ],
+        [
+          "museum",
+          "미술관 입장권 QR 코드",
+          "12월 31일 반 고흐 미술관 13:15"
+        ],
+        [
+          "student",
+          "영문 학생증과 재학증명서",
+          "H’ART 학생 할인 확인용"
+        ],
+        [
+          "pay",
+          "비접촉 결제 카드와 예비 카드",
+          "교통용 Visa 또는 Mastercard 챙기기"
+        ]
+      ]
+    ],
+    [
+      "휴대폰·충전",
+      [
+        [
+          "phone",
+          "휴대폰과 충전기",
+          ""
+        ],
+        [
+          "battery",
+          "충전한 보조 배터리와 짧은 케이블",
+          "카운트다운 출발 전 잔량 확인"
+        ],
+        [
+          "plug",
+          "플러그 어댑터 또는 멀티 충전기",
+          "필요한 경우만"
+        ],
+        [
+          "earphones",
+          "이어폰",
+          "미술관 오디오 가이드용"
+        ],
+        [
+          "sim",
+          "로밍 또는 eSIM 준비",
+          ""
+        ]
+      ]
+    ],
+    [
+      "의류·세면·개인용품",
+      [
+        [
+          "clothes",
+          "갈아입을 옷과 속옷",
+          ""
+        ],
+        [
+          "sleep",
+          "잠옷과 실내 슬리퍼",
+          ""
+        ],
+        [
+          "wash",
+          "칫솔·치약과 세면도구",
+          ""
+        ],
+        [
+          "skin",
+          "립밤·핸드크림·보습제",
+          ""
+        ],
+        [
+          "meds",
+          "평소 복용약과 개인 상비약",
+          ""
+        ],
+        [
+          "band",
+          "물집 방지 밴드",
+          ""
+        ]
+      ]
+    ],
+    [
+      "외출·쇼핑 가방",
+      [
+        [
+          "small",
+          "지퍼 달린 작은 크로스백",
+          "미술관과 카운트다운에 들고 갈 가방"
+        ],
+        [
+          "bag",
+          "접이식 장바구니",
+          "알버트 하인과 잔담 쇼핑용"
+        ],
+        [
+          "pouch",
+          "지퍼백과 완충 포장재",
+          "마요네즈 유리병과 미술관 머그컵 포장용"
+        ],
+        [
+          "wet",
+          "젖은 물건을 넣을 방수 파우치",
+          ""
+        ]
+      ]
+    ]
+  ]
+}
